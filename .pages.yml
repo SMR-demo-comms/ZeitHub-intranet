@@ -4,7 +4,83 @@ media:
   input: images
   output: images
 
+components:
+  icon:
+    label: Icon
+    type: select
+    options: { values: [pay, leave, shift, safe, it, learn, link, heart, people, truck, chat, doc, star, video, calendar, megaphone, home, search, info] }
+  video:
+    label: "Video link (YouTube, Vimeo or Microsoft Stream)"
+    type: string
+  blocks:
+    label: Page sections
+    type: block
+    list: true
+    blockKey: type
+    blocks:
+      - name: text
+        label: Text
+        fields:
+          - { name: heading, label: Heading, type: string }
+          - { name: body, label: "Text (leave a blank line between paragraphs)", type: text }
+      - name: image
+        label: Image
+        fields:
+          - { name: image, label: Image, type: image }
+          - { name: alt, label: "Alt text (describe the image for screen readers)", type: string }
+          - { name: caption, label: Caption, type: string }
+      - name: video
+        label: Video
+        fields:
+          - { name: heading, label: Heading, type: string }
+          - { name: url, component: video }
+      - name: cards
+        label: Cards with icons
+        fields:
+          - { name: heading, label: Heading, type: string }
+          - name: items
+            label: Cards
+            type: object
+            list: true
+            fields:
+              - { name: icon, component: icon }
+              - { name: icon_image, label: Or upload your own icon, type: image }
+              - { name: title, label: Title, type: string }
+              - { name: text, label: Text, type: text }
+              - { name: link, label: "Link (page name or https:// address)", type: string }
+              - { name: link_label, label: Link text, type: string }
+      - name: callout
+        label: Callout banner
+        fields:
+          - { name: title, label: Title, type: string }
+          - { name: text, label: Text, type: text }
+          - name: colour
+            label: Colour
+            type: select
+            options:
+              values:
+                - { value: "#00665D", label: Deep Teal }
+                - { value: "#12324A", label: Deep Navy }
+                - { value: "#B33F6A", label: Accessible Berry }
+          - { name: link, label: "Button link (optional)", type: string }
+          - { name: link_label, label: Button text, type: string }
+
 content:
+  - name: pages
+    label: Pages (page builder)
+    type: file
+    path: content/pages.json
+    list: true
+    fields:
+      - { name: key, label: "Page address (lowercase, hyphens, e.g. new-starters)", type: string, required: true }
+      - { name: title, label: Page title, type: string, required: true }
+      - { name: intro, label: Intro, type: text }
+      - { name: show_in_nav, label: Show in main menu, type: boolean }
+      - { name: nav_label, label: Menu label (short), type: string }
+      - { name: image, label: Top image, type: image }
+      - { name: image_alt, label: Top image alt text, type: string }
+      - { name: blocks, component: blocks }
+
   - name: site
     label: Home page and site settings
     type: file
@@ -36,10 +112,8 @@ content:
         fields:
           - { name: title, label: Title, type: string }
           - { name: link, label: "Link (page name such as people, or a full https:// address)", type: string }
-          - name: icon
-            label: Icon
-            type: select
-            options: { values: [pay, leave, shift, safe, it, learn, link] }
+          - { name: icon, component: icon }
+          - { name: icon_image, label: Or upload your own icon, type: image }
       - { name: footer_text, label: Footer text, type: text }
       - { name: accessibility_contact, label: Accessibility contact, type: string }
 
@@ -57,6 +131,8 @@ content:
       - { name: date, label: Date, type: date }
       - { name: summary, label: Summary, type: text }
       - { name: image, label: Image (optional), type: image }
+      - { name: image_alt, label: "Image alt text (describe it for screen readers)", type: string }
+      - { name: video, component: video }
 
   - name: events
     label: Events
@@ -105,6 +181,9 @@ content:
             - { value: "#00665D", label: Deep Teal }
             - { value: "#52606D", label: Slate }
       - { name: last_reviewed, label: Last reviewed, type: date }
+      - { name: image, label: Banner image (optional), type: image }
+      - { name: image_alt, label: Banner image alt text, type: string }
+      - { name: video, component: video }
       - name: tasks
         label: Top tasks
         type: object
@@ -112,8 +191,11 @@ content:
         fields:
           - { name: title, label: Task, type: string }
           - { name: text, label: Description, type: string }
+          - { name: icon, component: icon }
+          - { name: icon_image, label: Or upload your own icon, type: image }
           - { name: link, label: "Link (optional: page name or https:// address)", type: string }
       - { name: faqs, label: Common questions, type: string, list: true }
+      - { name: blocks, component: blocks, label: Extra sections }
 
   - name: wellbeing
     label: Wellbeing microsite
@@ -133,6 +215,8 @@ content:
             label: Colour
             type: select
             options: { values: ["#B33F6A", "#007A6E", "#12324A", "#00665D"] }
+          - { name: icon, component: icon }
+          - { name: icon_image, label: Or upload your own icon, type: image }
       - { name: help_title, label: Help banner heading, type: string }
       - { name: help_text, label: Help banner text, type: text }
       - { name: phone, label: Phone line, type: string }

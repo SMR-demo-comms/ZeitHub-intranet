@@ -5,17 +5,23 @@
     {
       "title": "Mind",
       "text": "Talking therapies, sleep guides and a mental health first aider at every site.",
-      "colour": "#B33F6A"
+      "colour": "#B33F6A",
+      "icon": "heart",
+      "icon_image": ""
     },
     {
       "title": "Body",
       "text": "Free flu jabs, back care for drivers and warehouse stretch routines.",
-      "colour": "#007A6E"
+      "colour": "#007A6E",
+      "icon": "people",
+      "icon_image": ""
     },
     {
       "title": "Money",
       "text": "Salary advance, free budgeting coaching and help with energy bills.",
-      "colour": "#12324A"
+      "colour": "#12324A",
+      "icon": "pay",
+      "icon_image": ""
     }
   ],
   "help_title": "Need to talk to someone today?",

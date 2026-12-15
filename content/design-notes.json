@@ -21,12 +21,12 @@
   },
   {
     "title": "Accessibility",
-    "text": "Skip link, landmarks, visible focus, 44px targets, live regions for filters, reduced-motion support and a dark mode. Pink is decorative only; text uses Accessible Berry and Deep Teal, which pass AA contrast.",
+    "text": "Dyslexia-friendly by default, following the British Dyslexia Association style guide: sans-serif fonts, 18px body text, 1.6 line spacing, slightly wider letter and word spacing, a cream background instead of bright white, left-aligned text and no italics. A reading options button adds larger text and extra spacing. Also: skip link, landmarks, visible focus, 44px targets, live regions, reduced motion and a dark mode. Pink is decorative only; text uses Accessible Berry and Deep Teal, which pass AA contrast.",
     "colour": "#A63D40"
   },
   {
     "title": "Differentiators",
-    "text": "A wellbeing microsite with its own sub-brand, a guided learning path for new leaders, and named owners with review dates on every hub.",
+    "text": "Reading options for dyslexic colleagues, a wellbeing microsite with its own sub-brand, a guided learning path for new leaders, a page builder for new pages with images, icons and video, and named owners with review dates on every hub.",
     "colour": "#52606D"
   },
   {
@@ -36,7 +36,7 @@
   },
   {
     "title": "Built on",
-    "text": "A static site on GitHub Pages, edited through Pages CMS, mirroring a SharePoint communication site with Viva Connections. Brand: the Canva colour palette, DM Serif Display for headings and Inter for text.",
+    "text": "A static site on GitHub Pages, edited through Pages CMS, mirroring a SharePoint communication site with Viva Connections. Brand: the Canva colour palette. Fonts: Lexend for headings, designed to improve reading fluency, and Atkinson Hyperlegible for body text, designed so that similar letters such as b, d, I, l and 1 are easy to tell apart.",
     "colour": "#1F2933"
   }
 ]

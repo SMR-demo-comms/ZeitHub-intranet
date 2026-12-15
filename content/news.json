@@ -4,41 +4,53 @@
     "category": "Company",
     "date": "2026-12-12",
     "summary": "Our biggest site investment in five years adds 120 roles and cuts trunking miles across the north.",
-    "image": ""
+    "image": "images/depot.svg",
+    "image_alt": "Illustration of a Meridian lorry outside a depot with three loading bays",
+    "video": ""
   },
   {
     "title": "Night shift handovers: what Leeds changed",
     "category": "Colleague stories",
     "date": "2026-12-10",
     "summary": "Jide Okafor and team on the whiteboard routine that cut shift-change delays by a third.",
-    "image": ""
+    "image": "",
+    "image_alt": "",
+    "video": ""
   },
   {
     "title": "Winter driving: five checks before you set off",
     "category": "Safety",
     "date": "2026-12-09",
     "summary": "Tyres, screen wash, lights, fuel and your route plan. Two minutes that matter.",
-    "image": ""
+    "image": "",
+    "image_alt": "",
+    "video": ""
   },
   {
     "title": "Pay day moves to 19 December",
     "category": "People",
     "date": "2026-12-05",
     "summary": "December pay arrives early so it lands before the holidays.",
-    "image": ""
+    "image": "",
+    "image_alt": "",
+    "video": ""
   },
   {
     "title": "Handheld scanners update this weekend",
     "category": "Technology",
     "date": "2026-12-04",
     "summary": "Scanners restart once overnight on Saturday. Here is what changes on screen.",
-    "image": ""
+    "image": "",
+    "image_alt": "",
+    "video": ""
   },
   {
     "title": "Bristol team raises £8,400 for the food bank",
     "category": "Colleague stories",
     "date": "2026-12-01",
     "summary": "A sponsored truck pull, a bake sale and a lot of tinsel.",
-    "image": ""
+    "image": "",
+    "image_alt": "",
+    "video": ""
   }
 ]

@@ -6,6 +6,7 @@ A static intranet demo built for an interview showcase. It runs on GitHub Pages,
 
 | What you see | File to edit | In Pages CMS |
 |---|---|---|
+| New pages built from sections (text, images, videos, icon cards, callouts) | `content/pages.json` | Pages (page builder) |
 | Site name, home headline, quick links, key figures, spotlight, footer | `content/site.json` | Home page and site settings |
 | News cards on the home page and the News page | `content/news.json` | News |
 | "Coming up" events (past dates hide automatically) | `content/events.json` | Events |
@@ -27,9 +28,25 @@ A static intranet demo built for an interview showcase. It runs on GitHub Pages,
 3. Pick a section in the sidebar, edit, and press Save. Each save is a commit.
 4. GitHub Pages republishes in about a minute.
 
+## Images, icons and video
+
+- **Images:** upload in any image field (news, hubs, pages, people). Always fill in the alt text: describe what the image shows.
+- **Icons:** pick one of 19 built-in icons from a list, or upload your own small image as an icon.
+- **Video:** paste a YouTube, Vimeo or Microsoft Stream (SharePoint) link into a video field. The site turns it into an embedded player.
+- **New pages:** in Pages (page builder), add a page, give it an address such as `benefits`, and stack sections. Tick "Show in main menu" to add it to the navigation.
+
+## Fonts and dyslexia-friendly design
+
+The site follows the British Dyslexia Association style guide:
+
+- Sans-serif fonts: **Lexend** for headings and **Atkinson Hyperlegible** for body text. Lexend was designed to improve reading fluency, and Atkinson Hyperlegible was designed so that similar letters (b/d, I/l/1) are easy to tell apart.
+- 18px body text, 1.6 line spacing, slightly wider letter and word spacing.
+- Cream background rather than bright white, left-aligned text, no italics and no all-caps.
+- The **Aa** button in the header lets each reader switch on larger text and extra spacing. The browser remembers the choice.
+
 ## Brand
 
-Colours come from the Canva palette: Deep Navy `#12324A`, Clear Teal `#007A6E`, Sarah Pink `#D95C8A`, Warm Cream `#F6F1E8`, Accessible Berry `#B33F6A`, Deep Teal `#00665D`, plus the tints. Sarah Pink is decoration only. Text and buttons use Berry and Deep Teal so they pass WCAG AA contrast. Headings are DM Serif Display and body text is Inter.
+Colours come from the Canva palette: Deep Navy `#12324A`, Clear Teal `#007A6E`, Sarah Pink `#D95C8A`, Warm Cream `#F6F1E8`, Accessible Berry `#B33F6A`, Deep Teal `#00665D`, plus the tints. Sarah Pink is decoration only. Text and buttons use Berry and Deep Teal so they pass WCAG AA contrast. Headings use Lexend and body text uses Atkinson Hyperlegible.
 
 ## Run it locally
 

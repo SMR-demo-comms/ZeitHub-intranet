@@ -1,0 +1,69 @@
+[
+  {
+    "key": "new-starters",
+    "title": "New starters",
+    "nav_label": "New starters",
+    "show_in_nav": true,
+    "intro": "Your first weeks at Meridian: what to expect, who to meet and where to find help.",
+    "image": "images/depot.svg",
+    "image_alt": "Illustration of a Meridian lorry outside a depot with three loading bays",
+    "blocks": [
+      {
+        "type": "text",
+        "heading": "Welcome aboard",
+        "body": "Whether you are joining a depot, the fleet or head office, your first month follows the same simple plan.\n\nYour line manager will meet you on day one, and a buddy from your team will show you around your site."
+      },
+      {
+        "type": "cards",
+        "heading": "Your first month",
+        "items": [
+          {
+            "icon": "calendar",
+            "icon_image": "",
+            "title": "Day one",
+            "text": "Site tour, safety induction and your kit.",
+            "link": "",
+            "link_label": ""
+          },
+          {
+            "icon": "learn",
+            "icon_image": "",
+            "title": "Week one",
+            "text": "Complete your four required courses in the training portal.",
+            "link": "learning",
+            "link_label": "Open the training portal"
+          },
+          {
+            "icon": "people",
+            "icon_image": "",
+            "title": "Week two",
+            "text": "Meet the People team and set up your benefits.",
+            "link": "people",
+            "link_label": "Visit People and culture"
+          },
+          {
+            "icon": "chat",
+            "icon_image": "",
+            "title": "Month one",
+            "text": "A check-in with your manager about how it is going.",
+            "link": "",
+            "link_label": ""
+          }
+        ]
+      },
+      {
+        "type": "video",
+        "heading": "A welcome from our CEO",
+        "url": ""
+      },
+      {
+        "type": "callout",
+        "title": "Stuck on anything?",
+        "text": "Your buddy and the IT service desk are there to help, on every shift.",
+        "colour": "#00665D",
+        "link": "it-help",
+        "link_label": "Get IT help"
+      }
+    ]
+  }
+]

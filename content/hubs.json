@@ -10,29 +10,41 @@
       {
         "title": "Payslips and P60s",
         "text": "View and download your pay documents.",
-        "link": ""
+        "link": "",
+        "icon": "pay",
+        "icon_image": ""
       },
       {
         "title": "Book annual leave",
         "text": "Check your balance and request time off.",
-        "link": ""
+        "link": "",
+        "icon": "leave",
+        "icon_image": ""
       },
       {
         "title": "Policies",
         "text": "Handbook, flexible working, family leave.",
-        "link": ""
+        "link": "",
+        "icon": "doc",
+        "icon_image": ""
       },
       {
         "title": "Benefits",
         "text": "Pension, cycle to work, discounts.",
-        "link": ""
+        "link": "",
+        "icon": "star",
+        "icon_image": ""
       }
     ],
     "faqs": [
       "When is pay day in December?",
       "How many leave days carry over?",
       "Who do I talk to about a grievance?"
-    ]
+    ],
+    "image": "",
+    "image_alt": "",
+    "video": "",
+    "blocks": []
   },
   {
     "key": "operations",
@@ -45,29 +57,41 @@
       {
         "title": "My shifts",
         "text": "See your rota and swap a shift.",
-        "link": ""
+        "link": "",
+        "icon": "shift",
+        "icon_image": ""
       },
       {
         "title": "Report a hazard",
         "text": "Two-minute form, photo optional.",
-        "link": ""
+        "link": "",
+        "icon": "safe",
+        "icon_image": ""
       },
       {
         "title": "Depot standards",
         "text": "5S, loading and yard safety guides.",
-        "link": ""
+        "link": "",
+        "icon": "doc",
+        "icon_image": ""
       },
       {
         "title": "Vehicle checks",
         "text": "Daily walk-round checklist.",
-        "link": ""
+        "link": "",
+        "icon": "truck",
+        "icon_image": ""
       }
     ],
     "faqs": [
       "How do I swap a shift?",
       "What counts as a near miss?",
       "Where are the yard speed limits?"
-    ]
+    ],
+    "image": "",
+    "image_alt": "",
+    "video": "",
+    "blocks": []
   },
   {
     "key": "it-help",
@@ -80,28 +104,40 @@
       {
         "title": "Reset my password",
         "text": "Self-service reset in two minutes.",
-        "link": ""
+        "link": "",
+        "icon": "it",
+        "icon_image": ""
       },
       {
         "title": "Service status",
         "text": "All systems running normally.",
-        "link": ""
+        "link": "",
+        "icon": "info",
+        "icon_image": ""
       },
       {
         "title": "Raise a ticket",
         "text": "For anything the guides do not fix.",
-        "link": ""
+        "link": "",
+        "icon": "chat",
+        "icon_image": ""
       },
       {
         "title": "Scanner guides",
         "text": "Handheld scanner how-to videos.",
-        "link": ""
+        "link": "",
+        "icon": "video",
+        "icon_image": ""
       }
     ],
     "faqs": [
       "My scanner will not connect to Wi-Fi",
       "How do I set up multi-factor sign-in?",
       "Can I use Teams on my own phone?"
-    ]
+    ],
+    "image": "",
+    "image_alt": "",
+    "video": "",
+    "blocks": []
   }
 ]

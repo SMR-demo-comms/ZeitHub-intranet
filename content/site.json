@@ -31,32 +31,38 @@
     {
       "title": "Payslips",
       "link": "people",
-      "icon": "pay"
+      "icon": "pay",
+      "icon_image": ""
     },
     {
       "title": "Book leave",
       "link": "people",
-      "icon": "leave"
+      "icon": "leave",
+      "icon_image": ""
     },
     {
       "title": "My shifts",
       "link": "operations",
-      "icon": "shift"
+      "icon": "shift",
+      "icon_image": ""
     },
     {
       "title": "Report a hazard",
       "link": "operations",
-      "icon": "safe"
+      "icon": "safe",
+      "icon_image": ""
     },
     {
       "title": "IT help",
       "link": "it-help",
-      "icon": "it"
+      "icon": "it",
+      "icon_image": ""
     },
     {
       "title": "Training",
       "link": "learning",
-      "icon": "learn"
+      "icon": "learn",
+      "icon_image": ""
     }
   ],
   "footer_text": "The intranet for Meridian Logistics. A demo built for an interview showcase; all names and figures are fictional.",
