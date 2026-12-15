@@ -1,0 +1,25 @@
+{
+  "title": "Feel well, work well",
+  "intro": "Our wellbeing campaign site: support for mind, body and money, open to everyone and their families.",
+  "sections": [
+    {
+      "title": "Mind",
+      "text": "Talking therapies, sleep guides and a mental health first aider at every site.",
+      "colour": "#B33F6A"
+    },
+    {
+      "title": "Body",
+      "text": "Free flu jabs, back care for drivers and warehouse stretch routines.",
+      "colour": "#007A6E"
+    },
+    {
+      "title": "Money",
+      "text": "Salary advance, free budgeting coaching and help with energy bills.",
+      "colour": "#12324A"
+    }
+  ],
+  "help_title": "Need to talk to someone today?",
+  "help_text": "The employee assistance line is free, confidential and open 24 hours. You can also speak to one of our 40 trained mental health first aiders.",
+  "phone": "0800 555 0199",
+  "text_line": "07700 900 555"
+}

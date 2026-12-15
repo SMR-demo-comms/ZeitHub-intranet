@@ -1,0 +1,64 @@
+{
+  "company": "Meridian Logistics",
+  "site_name": "Meridian Hub",
+  "user_name": "Ayesha Khan",
+  "hero_title": "Everything you need to do your best work, in one place.",
+  "hero_text": "News from across our depots, the tools you use every shift, and the people who can help.",
+  "spotlight": {
+    "initials": "JO",
+    "title": "Jide Okafor, night shift lead, Leeds depot",
+    "text": "Jide rebuilt the loading-bay handover so the morning team starts with a clear board. Delays at shift change dropped by a third."
+  },
+  "stats": [
+    {
+      "value": "4,200",
+      "label": "colleagues across 14 sites"
+    },
+    {
+      "value": "98.6%",
+      "label": "on-time deliveries"
+    },
+    {
+      "value": "62%",
+      "label": "of frontline staff using the hub weekly"
+    },
+    {
+      "value": "11,900",
+      "label": "training courses completed"
+    }
+  ],
+  "quick_links": [
+    {
+      "title": "Payslips",
+      "link": "people",
+      "icon": "pay"
+    },
+    {
+      "title": "Book leave",
+      "link": "people",
+      "icon": "leave"
+    },
+    {
+      "title": "My shifts",
+      "link": "operations",
+      "icon": "shift"
+    },
+    {
+      "title": "Report a hazard",
+      "link": "operations",
+      "icon": "safe"
+    },
+    {
+      "title": "IT help",
+      "link": "it-help",
+      "icon": "it"
+    },
+    {
+      "title": "Training",
+      "link": "learning",
+      "icon": "learn"
+    }
+  ],
+  "footer_text": "The intranet for Meridian Logistics. A demo built for an interview showcase; all names and figures are fictional.",
+  "accessibility_contact": "digital@meridian.example"
+}

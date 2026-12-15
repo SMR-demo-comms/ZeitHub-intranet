@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meridian Hub intranet</title>
+<meta name="claude:search" content="A demo company intranet called Meridian Hub for a fictional logistics firm, built as an interview showcase and editable through a CMS. Visitors move between a landing page, news, department hubs, a wellbeing microsite, a training portal with course progress, a staff directory and design notes. It uses deep navy, teal, berry pink and warm cream with a serif display face and soft wave shapes, like a SharePoint or Viva Connections home site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--navy:#12324A;--teal:#007A6E;--dteal:#00665D;--pink:#D95C8A;--berry:#B33F6A;--claret:#A63D40;--charcoal:#1F2933;--slate:#52606D;
+--bg:light-dark(#F6F1E8,#0d2131);--card:light-dark(#ffffff,#15344b);--ink:light-dark(#1F2933,#F6F1E8);--soft:light-dark(#52606D,#c6d2dc);
+--head:light-dark(#12324A,#F6F1E8);--link:light-dark(#00665D,#7fd3c6);--accent:light-dark(#B33F6A,#f39ab9);
+--pteal:light-dark(#DDEFEA,#123f3d);--blush:light-dark(#F7DCE6,#4a2335);--sand:light-dark(#D8C6A5,#5a4c35);--mist:light-dark(#CFE8F3,#183e55);
+--line:light-dark(#e3d9c8,#2a4a62);--wall:light-dark(#efe5d4,#16324a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;color:var(--head);line-height:1.08;margin:0 0 .4em}
+h1{font-size:clamp(34px,5vw,54px)}h2{font-size:clamp(26px,3.2vw,36px)}h3{font-size:22px}
+p{margin:0 0 1em;max-width:68ch}
+a{color:var(--link);text-underline-offset:3px}
+img,svg{max-width:100%}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--navy);color:#fff;padding:10px 16px;z-index:9;border-radius:8px}
+.skip:focus{left:16px}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(4vw,16px)}
+.band{padding-block:clamp(28px,4vw,56px)}
+/* top bar */
+header.top{background:#12324A;color:#F6F1E8;position:sticky;top:0;z-index:5}
+.bar{display:flex;align-items:center;gap:16px;min-height:64px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;color:#F6F1E8;text-decoration:none;font-family:"DM Serif Display",serif;font-size:24px}
+.search{flex:1;display:flex;max-width:420px;margin-inline-start:auto}
+.search input{flex:1;font:inherit;font-size:16px;border:0;border-radius:22px 0 0 22px;padding:10px 16px;background:#F6F1E8;color:#1F2933;min-height:44px}
+.search button{border:0;border-radius:0 22px 22px 0;background:#007A6E;color:#fff;padding:0 18px;font:600 15px Inter,sans-serif;cursor:pointer}
+.me{width:40px;height:40px;border-radius:50%;background:#D95C8A;color:#12324A;display:grid;place-items:center;font-weight:700}
+nav.main{background:light-dark(#fff,#0b1b28);border-bottom:1px solid var(--line)}
+nav.main ul{list-style:none;margin:0;padding:0;display:flex;gap:4px;overflow-x:auto}
+nav.main a{display:block;padding:14px 14px;color:var(--ink);text-decoration:none;font-weight:500;white-space:nowrap;border-bottom:3px solid transparent}
+nav.main a[aria-current=page]{border-color:var(--accent);color:var(--head);font-weight:700}
+nav.main a:hover{background:var(--pteal)}
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);align-items:center;gap:24px;padding-top:clamp(24px,4vw,48px)}
+.hero p.lead{font-size:18px;color:var(--soft)}
+.art{position:relative}
+.art svg{display:block;width:100%;height:auto}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:10px 20px;border-radius:24px;background:#007A6E;color:#fff;text-decoration:none;font-weight:600;border:2px solid #007A6E;cursor:pointer;font-size:15px;font-family:inherit}
+.btn.alt{background:transparent;color:var(--head);border-color:var(--head)}
+.btn.berry{background:#B33F6A;border-color:#B33F6A}
+/* grids and cards */
+.grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.g2{display:grid;gap:28px;grid-template-columns:minmax(0,2fr) minmax(0,1fr)}
+.card{background:var(--card);border-radius:18px;padding:22px;box-shadow:0 1px 0 var(--line)}
+.card h3{margin-bottom:.3em}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:3px 10px;border-radius:12px;background:var(--pteal);color:var(--link);margin-bottom:10px}
+.tag.p{background:var(--blush);color:var(--accent)}.tag.s{background:var(--sand);color:light-dark(#3d3324,#f6f1e8)}.tag.m{background:var(--mist);color:light-dark(#12324A,#e6f3fa)}
+.muted{color:var(--soft);font-size:14px}
+.quick{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr))}
+.quick a{display:flex;flex-direction:column;gap:8px;padding:16px;border-radius:14px;background:var(--card);text-decoration:none;color:var(--head);font-weight:600;min-height:96px}
+.quick a:hover{background:var(--pteal)}
+.quick svg{width:28px;height:28px}
+.wave{display:block;width:100%;height:60px}
+.navyband{background:#12324A;color:#F6F1E8}
+.navyband h2,.navyband h3{color:#F6F1E8}.navyband p{color:#dce6ee}
+.navyband a{color:#9fe3d8}
+.figs{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr))}
+.fig b{display:block;font-family:"DM Serif Display",serif;font-size:46px;font-weight:400;color:#F7DCE6;line-height:1}
+.list{list-style:none;margin:0;padding:0}
+.list li{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}
+.date{flex:none;width:56px;text-align:center;border-radius:12px;background:var(--blush);color:var(--accent);padding:6px 0;font-weight:700;line-height:1.1}
+.date small{display:block;font-size:13px;font-weight:600}
+.rsvp{margin-inline-start:auto;flex:none;align-self:center;min-height:44px;padding:0 14px;border-radius:22px;border:2px solid var(--link);background:transparent;color:var(--link);font:600 14px Inter,sans-serif;cursor:pointer}
+.rsvp[aria-pressed=true]{background:#007A6E;border-color:#007A6E;color:#fff}
+.poll button{display:block;width:100%;text-align:left;margin:8px 0;min-height:44px;padding:10px 14px;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;cursor:pointer;position:relative;overflow:hidden}
+.poll .fill{position:absolute;inset:0 auto 0 0;background:var(--pteal);z-index:0}
+.poll span{position:relative}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}
+.chip{min-height:44px;padding:0 16px;border-radius:22px;border:2px solid var(--line);background:var(--card);color:var(--ink);font:500 15px Inter,sans-serif;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+:root[data-theme=dark] .chip[aria-pressed=true]{background:#F6F1E8;color:#12324A}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .chip[aria-pressed=true]{background:#F6F1E8;color:#12324A}}
+.pagehead{background:var(--wall);position:relative;overflow:hidden}
+.pagehead .wrap{position:relative;z-index:1;padding-block:clamp(28px,5vw,60px)}
+.pagehead svg.deco{position:absolute;right:0;bottom:0;width:min(46%,520px);height:100%}
+.crumb{font-size:14px;color:var(--soft);margin-bottom:8px}
+.crumb a{color:var(--soft)}
+/* microsite */
+.micro{--mh:#B33F6A}
+.micro .pagehead{background:#F7DCE6;color:#12324A}
+.micro .pagehead h1{color:#12324A}.micro .pagehead p{color:#3a2a33}.micro .crumb,.micro .crumb a{color:#5b3848}
+.subnav{display:flex;gap:6px;flex-wrap:wrap;margin-top:16px}
+.subnav a{padding:8px 14px;border-radius:18px;background:#fff;color:#7d2b4a;text-decoration:none;font-weight:600;font-size:15px}
+/* training */
+.progress{height:12px;border-radius:6px;background:var(--line);overflow:hidden}
+.progress i{display:block;height:100%;background:#007A6E;border-radius:6px}
+.course{display:flex;flex-direction:column;gap:6px}
+.course .row{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:auto;padding-top:10px}
+.done{color:var(--link);font-weight:700;font-size:14px}
+.steps{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));counter-reset:s}
+.step{background:var(--card);border-radius:14px;padding:16px;border-top:6px solid var(--c,#007A6E)}
+/* directory */
+.people{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr))}
+.person{display:flex;gap:14px;align-items:center}
+.av{flex:none;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font-weight:700;color:#12324A}
+label.f{display:block;font-weight:600;margin-bottom:6px}
+input.f,select.f{font:inherit;font-size:16px;min-height:44px;padding:8px 14px;border-radius:12px;border:2px solid var(--line);background:var(--card);color:var(--ink);width:100%}
+.frow{display:grid;gap:12px;grid-template-columns:minmax(0,2fr) minmax(0,1fr);margin-bottom:20px}
+/* showcase notes */
+.note{border-left:6px solid var(--c,#007A6E);background:var(--card);border-radius:0 14px 14px 0;padding:16px 20px}
+footer{background:#12324A;color:#dce6ee;margin-top:0}
+footer a{color:#9fe3d8}
+footer .cols{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));padding-block:36px}
+footer h3{color:#F6F1E8;font-size:20px}
+footer ul{list-style:none;padding:0;margin:0}footer li{padding:4px 0}
+.view[hidden]{display:none}
+.newsimg{width:calc(100% + 44px);margin:-22px -22px 14px;aspect-ratio:16/9;object-fit:cover;border-radius:18px 18px 0 0;display:block;max-width:none}
+.av img{width:100%;height:100%;border-radius:50%;object-fit:cover}
+#loading{padding:60px 16px;text-align:center;color:var(--soft)}
+.sample{font-size:13px;color:var(--soft)}
+@media(max-width:820px){.hero,.g2,.frow{grid-template-columns:minmax(0,1fr)}.search{max-width:none;order:3;flex-basis:100%;margin-bottom:10px}.pagehead svg.deco{opacity:.35}}
+@media(prefers-reduced-motion:no-preference){.progress i{transition:width .4s}}
+</style>
+</head>
+<body>
+<a class="skip" href="#content">Skip to main content</a>
+<header class="top">
+ <div class="wrap bar">
+  <a class="logo" href="#home" aria-label="Home">
+   <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="16" fill="#F6F1E8"/><path d="M3 21c6-6 12 4 28-4v6c-6 6-16 8-24 4z" fill="#007A6E"/><path d="M5 26c8-2 14 2 24-2-3 5-8 8-12 8S8 30 5 26z" fill="#D95C8A"/></svg>
+   <span data-t="site_name">Meridian Hub</span></a>
+  <form class="search" role="search" id="sform">
+   <label for="q" style="position:absolute;left:-999px">Search the intranet</label>
+   <input id="q" type="search" placeholder="Search people, pages and news">
+   <button type="submit">Search</button>
+  </form>
+  <div class="me" id="me"></div>
+ </div>
+</header>
+<nav class="main" aria-label="Main"><div class="wrap"><ul id="nav"></ul></div></nav>
+<main id="content" tabindex="-1">
+<p id="loading">Loading the intranet…</p>
+
+<section class="view" id="v-home" data-title="Home" hidden>
+ <div style="background:var(--wall)">
+ <div class="wrap hero">
+  <div>
+   <p class="muted" id="greet"></p>
+   <h1 data-t="hero_title"></h1>
+   <p class="lead" data-t="hero_text"></p>
+   <div class="btns"><a class="btn" href="#learning">Continue my training</a><a class="btn alt" href="#directory">Find a colleague</a></div>
+  </div>
+  <div class="art"><svg viewBox="0 0 520 420" role="img" aria-label="Illustration of a stack of pink, teal and navy books with a cream mug and a plant in a vase">
+<defs><linearGradient id="wl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="var(--wall)"/><stop offset="1" stop-color="var(--sand)"/></linearGradient>
+<clipPath id="arch"><path d="M80 420V170C80 70 170 10 290 10S520 70 520 170V420z"/></clipPath></defs>
+<path d="M60 420V160C60 60 160 0 290 0S520 60 520 160V420z" fill="#007A6E"/>
+<g clip-path="url(#arch)">
+<rect width="520" height="420" fill="url(#wl)"/>
+<path d="M300 40l60 300M360 30l60 300M240 60l60 300" stroke="#fff" stroke-opacity=".25" stroke-width="22"/>
+<rect x="80" y="300" width="440" height="120" fill="var(--line)"/>
+<ellipse cx="300" cy="352" rx="150" ry="10" fill="#12324A" opacity=".18"/>
+<rect x="170" y="300" width="250" height="44" rx="4" fill="#12324A"/><rect x="170" y="300" width="250" height="8" rx="3" fill="#1d4a6b"/><rect x="408" y="304" width="10" height="36" fill="#F6F1E8"/>
+<rect x="160" y="262" width="244" height="40" rx="4" fill="#007A6E"/><rect x="160" y="262" width="244" height="7" rx="3" fill="#169a8b"/><rect x="392" y="266" width="10" height="32" fill="#F6F1E8"/>
+<rect x="178" y="226" width="226" height="38" rx="4" fill="#D95C8A"/><rect x="178" y="226" width="226" height="7" rx="3" fill="#e57fa4"/><rect x="392" y="230" width="10" height="30" fill="#F6F1E8"/>
+<path d="M232 150h80v66c0 8-8 12-40 12s-40-4-40-12z" fill="#F6F1E8"/><ellipse cx="272" cy="150" rx="40" ry="8" fill="#e8dfcf"/><ellipse cx="272" cy="151" rx="32" ry="5" fill="#8a6a4a"/>
+<path d="M312 166c26-4 30 36 0 38" fill="none" stroke="#F6F1E8" stroke-width="9"/>
+<path d="M436 300c-20-30-18-80 4-104h40c22 24 24 74 4 104z" fill="#efe7da"/><path d="M450 200v100M462 200v100M474 200v100" stroke="#d8ccb8" stroke-width="3"/>
+<g fill="#5d7b54"><path d="M460 198C450 140 420 100 380 70c40 10 70 60 80 128z"/>
+<ellipse cx="400" cy="92" rx="22" ry="8" transform="rotate(-30 400 92)"/><ellipse cx="420" cy="122" rx="24" ry="8" transform="rotate(20 420 122)"/><ellipse cx="436" cy="150" rx="22" ry="8" transform="rotate(-35 436 150)"/>
+<path d="M462 196C470 130 500 90 520 60c-8 50-30 100-56 136z"/><ellipse cx="500" cy="100" rx="22" ry="8" transform="rotate(30 500 100)"/><ellipse cx="486" cy="140" rx="22" ry="8" transform="rotate(-25 486 140)"/><ellipse cx="370" cy="76" rx="20" ry="7" transform="rotate(15 370 76)"/></g>
+</g>
+<path d="M0 420C120 380 260 400 380 350S500 300 520 300V420z" fill="#007A6E"/>
+<path d="M90 420C220 400 340 410 430 370S510 340 520 338V420z" fill="#D95C8A"/>
+</svg></div>
+ </div>
+ <svg class="wave" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40C300 0 600 70 1200 10V60H0z" fill="var(--bg)"/></svg>
+ </div>
+ <div class="wrap band"><h2>Quick links</h2><div class="quick" id="quick"></div></div>
+ <div class="wrap band" style="padding-top:0">
+  <div class="g2">
+   <div>
+    <div style="display:flex;justify-content:space-between;align-items:baseline;gap:10px"><h2>Latest news</h2><a href="#news">All news</a></div>
+    <div class="grid" id="homenews"></div>
+   </div>
+   <aside aria-label="Events and pulse poll">
+    <div class="card"><h3>Coming up</h3><ul class="list" id="events"></ul></div>
+    <div class="card poll" style="margin-top:20px"><h3>Pulse check</h3><p id="pollq"></p><div id="pollopts"></div><p class="muted" id="pollnote" aria-live="polite"></p></div>
+   </aside>
+  </div>
+ </div>
+ <div class="navyband band"><div class="wrap"><h2>Our year so far</h2><div class="figs" id="figs"></div><p class="sample" style="color:#b9c7d3;margin-top:18px">Sample figures for a fictional company.</p></div></div>
+ <div class="wrap band">
+  <div class="g2">
+   <div class="card" style="display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:center;background:var(--pteal)">
+    <div class="av" style="width:96px;height:96px;font-size:30px;background:#D95C8A" id="spi"></div>
+    <div><span class="tag p">Colleague spotlight</span><h3 id="spt"></h3><p id="spx"></p><a href="#news">More colleague stories</a></div>
+   </div>
+   <div class="card" style="background:var(--blush)"><span class="tag p">Wellbeing</span><h3 id="wbteaser"></h3><p id="wbteasertext"></p><a href="#wellbeing" style="color:var(--accent)">Visit the wellbeing microsite</a></div>
+  </div>
+ </div>
+</section>
+
+<section class="view" id="v-news" data-title="News" hidden>
+ <div class="pagehead"><div class="wrap"><p class="crumb"><a href="#home">Home</a> / News</p><h1>News and stories</h1><p>Company updates, depot news and colleague stories. Filter by topic.</p></div></div>
+ <div class="wrap band"><div class="filters" id="newsfilters" role="group" aria-label="Filter news by topic"></div><div class="grid" id="newslist" aria-live="polite"></div></div>
+</section>
+
+<section class="view" id="v-hubs" data-title="Hubs" hidden>
+ <div class="pagehead"><div class="wrap"><p class="crumb"><a href="#home">Home</a> / Department hubs</p><h1>Department hubs</h1><p>Each hub is owned by its team, follows one template and is reviewed every six months.</p></div></div>
+ <div class="wrap band"><div class="grid" id="hublist"></div></div>
+</section>
+
+<section class="view" id="v-hub" data-title="Hub" hidden>
+ <div class="pagehead"><div class="wrap"><p class="crumb"><a href="#home">Home</a> / <a href="#hubs">Hubs</a> / <span id="hubcrumb"></span></p><h1 id="hubtitle"></h1><p id="hubsum"></p></div></div>
+ <div class="wrap band" id="hubbody"></div>
+</section>
+
+<section class="view micro" id="v-wellbeing" data-title="Wellbeing" hidden>
+ <div class="pagehead"><div class="wrap"><p class="crumb"><a href="#home">Home</a> / Wellbeing microsite</p><h1 id="wbtitle"></h1><p id="wbintro"></p><nav class="subnav" aria-label="Wellbeing sections" id="wbnav"></nav></div></div>
+ <div class="wrap band"><div class="grid" id="wbgrid"></div></div>
+ <div class="band" style="background:#B33F6A;color:#fff" id="wb-help">
+  <div class="wrap g2" style="align-items:center">
+   <div><h2 style="color:#fff" id="wbht"></h2><p style="color:#fff" id="wbhx"></p></div>
+   <div class="card" style="background:#fff;color:#1F2933"><p style="margin:0"><b>Assistance line:</b> <span id="wbph"></span><br><b>Text:</b> <span id="wbtx"></span><br><span class="sample">Sample numbers for a demo site.</span></p></div>
+  </div>
+ </div>
+</section>
+
+<section class="view" id="v-learning" data-title="Training portal" hidden>
+ <div class="pagehead" style="background:var(--pteal)"><div class="wrap"><p class="crumb"><a href="#home">Home</a> / Training portal</p><h1>Training portal</h1><p>Your required courses, learning paths and progress. Mark a course complete to see your progress update.</p></div></div>
+ <div class="wrap band">
+  <div class="g2">
+   <div class="card"><h3>My required training</h3><p class="muted" id="progtext"></p><div class="progress" role="progressbar" aria-label="Required training complete" id="progbar" aria-valuemin="0" aria-valuemax="100"><i></i></div></div>
+   <div class="card" style="background:var(--blush)"><h3>Next deadline</h3><p id="nextdue" style="margin:0"></p></div>
+  </div>
+  <h2 style="margin-top:36px">Courses</h2>
+  <div class="filters" id="cfilters" role="group" aria-label="Filter courses"></div>
+  <div class="grid" id="courses" aria-live="polite"></div>
+  <h2 style="margin-top:40px" id="pathtitle"></h2>
+  <div class="steps" id="path"></div>
+ </div>
+</section>
+
+<section class="view" id="v-directory" data-title="People directory" hidden>
+ <div class="pagehead"><div class="wrap"><p class="crumb"><a href="#home">Home</a> / People directory</p><h1>Find a colleague</h1><p>Search by name, role or skill, and filter by site.</p></div></div>
+ <div class="wrap band">
+  <div class="frow">
+   <div><label class="f" for="dq">Name, role or skill</label><input class="f" id="dq" type="search" placeholder="Try 'payroll' or 'forklift'"></div>
+   <div><label class="f" for="ds">Site</label><select class="f" id="ds"><option value="">All sites</option></select></div>
+  </div>
+  <p class="muted" id="dcount" aria-live="polite"></p>
+  <div class="people" id="people"></div>
+ </div>
+</section>
+
+<section class="view" id="v-showcase" data-title="Design notes" hidden>
+ <div class="pagehead" style="background:var(--mist)"><div class="wrap"><p class="crumb"><a href="#home">Home</a> / Design notes</p><h1>How this intranet was designed</h1><p>A guide for interviewers: the decisions behind each part of this demo, and where they come from in the strategy.</p></div></div>
+ <div class="wrap band"><div class="grid" id="notes"></div>
+ <h2 style="margin-top:40px">Colour palette in use</h2>
+ <div class="grid" id="swatches" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr))"></div></div>
+</section>
+
+<section class="view" id="v-search" data-title="Search results" hidden>
+ <div class="pagehead"><div class="wrap"><p class="crumb"><a href="#home">Home</a> / Search</p><h1 id="sh">Search</h1></div></div>
+ <div class="wrap band"><div id="sres" aria-live="polite"></div></div>
+</section>
+</main>
+
+<footer>
+ <svg class="wave" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true" style="background:var(--bg)"><path d="M0 30C300 70 700 0 1200 40V60H0z" fill="#007A6E"/><path d="M0 45C400 70 800 20 1200 55V60H0z" fill="#12324A"/></svg>
+ <div class="wrap cols">
+  <div><h3 data-t="site_name"></h3><p data-t="footer_text"></p></div>
+  <div><h3>Help</h3><ul id="fhubs"></ul></div>
+  <div><h3>Accessibility</h3><p>Built to WCAG 2.2 AA. Tell us if something doesn't work for you: <span data-t="accessibility_contact"></span></p></div>
+ </div>
+</footer>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const col=(c,d)=>/^#[0-9a-f]{3,8}$/i.test(c||'')?c:d;
+const key=s=>String(s||'').toLowerCase().replace(/[^a-z0-9-]+/g,'-').replace(/^-|-$/g,'');
+const img=s=>/^(https:\/\/|\/?images\/)/.test(s||'')?esc(s.replace(/^\//,'')):'';
+const store={get(k,d){try{return JSON.parse(localStorage.getItem('mh-'+k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem('mh-'+k,JSON.stringify(v))}catch(e){}}};
+const dt=(d,o)=>{const x=new Date(String(d)+'T12:00');return isNaN(x)?'':x.toLocaleDateString('en-GB',o)};
+const files=['site','news','events','poll','hubs','wellbeing','courses','learning-path','people','design-notes'];
+
+Promise.all(files.map(f=>fetch('content/'+f+'.json').then(r=>{if(!r.ok)throw new Error(f);return r.json()})))
+.then(a=>start(Object.fromEntries(files.map((f,i)=>[f,a[i]]))))
+.catch(e=>{$('#loading').textContent='The content files could not be loaded ('+e.message+'). Open the site through its web address, not as a local file.'});
+
+function start(C){
+const S=C.site,hubs=C.hubs||[],news=[...(C.news||[])].sort((a,b)=>String(b.date).localeCompare(String(a.date)));
+$('#loading').remove();
+document.querySelectorAll('[data-t]').forEach(el=>el.textContent=S[el.dataset.t]??'');
+const first=(S.user_name||'').split(' ')[0],ini=(S.user_name||'').split(' ').map(w=>w[0]).join('').slice(0,2);
+$('#me').textContent=ini;$('#me').title=S.user_name||'';$('#me').setAttribute('aria-label','Signed in as '+(S.user_name||''));
+const hr=new Date().getHours();
+$('#greet').textContent=(hr<12?'Good morning':hr<18?'Good afternoon':'Good evening')+(first?', '+first:'');
+
+const navItems=[['home','Home'],['news','News'],['hubs','Hubs'],['learning','Training'],['wellbeing','Wellbeing'],['directory','People'],['showcase','Design notes']];
+$('#nav').innerHTML=navItems.map(([h,t])=>`<li><a href="#${h}" data-h="${h}">${t}</a></li>`).join('');
+
+const icon=p=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
+const ic={pay:'<rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/>',leave:'<rect x="3" y="4" width="18" height="17" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/>',shift:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',safe:'<path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/>',it:'<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/>',learn:'<path d="M2 8l10-5 10 5-10 5z"/><path d="M6 10v5c3 3 9 3 12 0v-5"/>',link:'<path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/>'};
+const href=l=>/^https:\/\//.test(l||'')?esc(l):'#'+key(l||'home');
+$('#quick').innerHTML=(S.quick_links||[]).map(q=>`<a href="${href(q.link)}">${icon(ic[q.icon]||ic.link)}${esc(q.title)}</a>`).join('');
+
+/* spotlight + teaser */
+$('#spi').textContent=S.spotlight?.initials||'';$('#spt').textContent=S.spotlight?.title||'';$('#spx').textContent=S.spotlight?.text||'';
+$('#wbteaser').textContent=C.wellbeing.title||'';$('#wbteasertext').textContent=C.wellbeing.intro||'';
+$('#figs').innerHTML=(S.stats||[]).map(s=>`<div class="fig"><b>${esc(s.value)}</b>${esc(s.label)}</div>`).join('');
+
+/* news */
+const tagc={Company:'',Safety:'p',People:'s',Technology:'m','Colleague stories':'p'};
+const newsCard=n=>`<article class="card">${img(n.image)?`<img class="newsimg" src="${img(n.image)}" alt="">`:''}<span class="tag ${tagc[n.category]??''}">${esc(n.category)}</span><h3>${esc(n.title)}</h3><p>${esc(n.summary)}</p><p class="muted" style="margin:0">${dt(n.date,{day:'numeric',month:'short',year:'numeric'})}</p></article>`;
+$('#homenews').innerHTML=news.slice(0,4).map(newsCard).join('');
+let nf='All';const cats=['All',...new Set(news.map(n=>n.category).filter(Boolean))];
+const drawNews=()=>{$('#newsfilters').innerHTML=cats.map((c,i)=>`<button class="chip" aria-pressed="${c===nf}" data-i="${i}">${esc(c)}</button>`).join('');
+ $('#newslist').innerHTML=news.filter(n=>nf==='All'||n.category===nf).map(newsCard).join('')};
+$('#newsfilters').addEventListener('click',e=>{const b=e.target.closest('button');if(b){nf=cats[b.dataset.i];drawNews();$(`#newsfilters [data-i="${b.dataset.i}"]`).focus()}});
+drawNews();
+
+/* events: upcoming only */
+const today=new Date();const tk=`${today.getFullYear()}-${String(today.getMonth()+1).padStart(2,'0')}-${String(today.getDate()).padStart(2,'0')}`;
+const evs=(C.events||[]).filter(e=>String(e.date)>=tk).sort((a,b)=>String(a.date).localeCompare(String(b.date))).slice(0,4);
+let rs=store.get('rsvp2',{});
+const drawEv=()=>{$('#events').innerHTML=evs.length?evs.map((e,i)=>{const k=e.date+e.title;return `<li><div class="date">${dt(e.date,{day:'numeric'})}<small>${dt(e.date,{month:'short'})}</small></div><div><b>${esc(e.title)}</b><div class="muted">${esc(e.details)}</div></div><button class="rsvp" data-i="${i}" aria-pressed="${!!rs[k]}" aria-label="${rs[k]?'Going':'RSVP'}: ${esc(e.title)}">${rs[k]?'Going':'RSVP'}</button></li>`}).join(''):'<li>No upcoming events.</li>'};
+$('#events').addEventListener('click',e=>{const b=e.target.closest('.rsvp');if(b){const ev=evs[b.dataset.i],k=ev.date+ev.title;rs[k]=!rs[k];store.set('rsvp2',rs);drawEv();$(`.rsvp[data-i="${b.dataset.i}"]`).focus()}});
+drawEv();
+
+/* poll */
+const P=C.poll,pk='poll-'+key(P.question);
+$('#pollq').textContent=P.question||'';
+const drawPoll=()=>{const v=store.get(pk,null);
+ $('#pollopts').innerHTML=(P.options||[]).map((o,i)=>`<button data-i="${i}" ${v!==null?'aria-disabled="true"':''}>${v!==null?`<i class="fill" style="width:${Math.max(0,Math.min(100,+o.percent||0))}%"></i>`:''}<span>${esc(o.label)}${v!==null?` · ${+o.percent||0}%`:''}${v===i?' (your vote)':''}</span></button>`).join('');
+ $('#pollnote').textContent=v!==null?`Thanks. Results from ${Number(P.responses||0).toLocaleString('en-GB')} sample responses.`:'One tap, anonymous. Results show after you vote.'};
+$('#pollopts').addEventListener('click',e=>{const b=e.target.closest('button');if(b&&store.get(pk,null)===null){store.set(pk,+b.dataset.i);drawPoll()}});
+drawPoll();
+
+/* hubs */
+const hubKeys=hubs.map(h=>key(h.key||h.title));
+const tc=['p','','m','s'];
+$('#hublist').innerHTML=hubs.map((h,i)=>`<a class="card" href="#${hubKeys[i]}" style="text-decoration:none;color:inherit;border-top:6px solid ${col(h.colour,'#007A6E')}"><span class="tag ${tc[i%4]}">Hub</span><h3>${esc(h.title)}</h3><p style="margin:0">${esc(h.summary)}</p></a>`).join('')
+ +`<a class="card" href="#learning" style="text-decoration:none;color:inherit;border-top:6px solid #007A6E"><span class="tag">Portal</span><h3>Training portal</h3><p style="margin:0">Required courses and learning paths</p></a><a class="card" href="#wellbeing" style="text-decoration:none;color:inherit;border-top:6px solid #B33F6A"><span class="tag p">Microsite</span><h3>Wellbeing</h3><p style="margin:0">Mind, body, money</p></a>`;
+$('#fhubs').innerHTML=hubs.map((h,i)=>`<li><a href="#${hubKeys[i]}">${esc(h.title)}</a></li>`).join('')+'<li><a href="#showcase">Design notes</a></li>';
+const drawHub=i=>{const h=hubs[i],c=col(h.colour,'#007A6E');
+ $('#hubcrumb').textContent=h.title;$('#hubtitle').textContent=h.title;$('#hubsum').textContent=h.summary||'';
+ $('#v-hub').dataset.title=h.title;
+ $('#hubbody').innerHTML=`<h2>Top tasks</h2><div class="quick" style="margin-bottom:32px">${(h.tasks||[]).map(t=>`<a href="${t.link?href(t.link):'#'+hubKeys[i]}" style="border-top:6px solid ${c}">${esc(t.title)}<span class="muted" style="font-weight:400">${esc(t.text)}</span></a>`).join('')}</div>
+ <div class="g2"><div class="card"><h3>Common questions</h3><ul class="list">${(h.faqs||[]).map(q=>`<li>${esc(q)}</li>`).join('')}</ul></div>
+ <div class="card" style="background:var(--pteal)"><h3>Page owner</h3><p>${esc(h.owner)}</p><p class="muted" style="margin:0">${h.last_reviewed?'Last reviewed '+dt(h.last_reviewed,{day:'numeric',month:'long',year:'numeric'})+'.':''}</p></div></div>`};
+
+/* wellbeing */
+const W=C.wellbeing;
+$('#wbtitle').textContent=W.title||'';$('#wbintro').textContent=W.intro||'';
+$('#wbnav').innerHTML=(W.sections||[]).map(s=>`<a href="#wb-${key(s.title)}">${esc(s.title)}</a>`).join('')+'<a href="#wb-help">Get help now</a>';
+$('#wbgrid').innerHTML=(W.sections||[]).map(s=>`<div class="card" id="wb-${key(s.title)}" style="border-top:8px solid ${col(s.colour,'#B33F6A')}"><h3>${esc(s.title)}</h3><p style="margin:0">${esc(s.text)}</p></div>`).join('');
+$('#wbht').textContent=W.help_title||'';$('#wbhx').textContent=W.help_text||'';$('#wbph').textContent=W.phone||'';$('#wbtx').textContent=W.text_line||'';
+
+/* training */
+const courses=(C.courses||[]).map((c,i)=>({...c,id:c.id||key(c.title)||'c'+i}));
+let done=store.get('done',{hs:true});let cf='All';
+const ctypes=['All',...new Set(courses.map(c=>c.type).filter(Boolean))];
+const drawCourses=()=>{
+ const req=courses.filter(c=>c.type==='Required'),n=req.filter(c=>done[c.id]).length,pct=req.length?Math.round(n/req.length*100):100;
+ $('#progtext').textContent=`${n} of ${req.length} required courses complete (${pct}%)`;
+ $('#progbar').setAttribute('aria-valuenow',pct);$('#progbar i').style.width=pct+'%';
+ const next=req.filter(c=>!done[c.id]&&c.due).sort((a,b)=>String(a.due).localeCompare(String(b.due)))[0];
+ $('#nextdue').innerHTML=next?`<b>${esc(next.title)}</b><br>Due ${dt(next.due,{day:'numeric',month:'long'})} · ${+next.minutes||0} minutes`:'You are up to date. Nice work.';
+ $('#cfilters').innerHTML=ctypes.map((c,i)=>`<button class="chip" aria-pressed="${c===cf}" data-i="${i}">${esc(c)}</button>`).join('');
+ $('#courses').innerHTML=courses.filter(c=>cf==='All'||c.type===cf).map(c=>{const i=courses.indexOf(c);return `<div class="card course"><span class="tag ${c.type==='Required'?'p':c.type==='Skills'?'m':''}">${esc(c.type)}</span><h3>${esc(c.title)}</h3><span class="muted">${+c.minutes||0} minutes${c.due?' · due '+dt(c.due,{day:'numeric',month:'long'}):''}</span><div class="row">${done[c.id]?'<span class="done">Completed</span>':'<span class="muted">Not started</span>'}<button class="btn ${done[c.id]?'alt':''}" data-c="${i}">${done[c.id]?'Undo':'Mark complete'}</button></div></div>`}).join('');
+};
+$('#cfilters').addEventListener('click',e=>{const b=e.target.closest('button');if(b){cf=ctypes[b.dataset.i];drawCourses();$(`#cfilters [data-i="${b.dataset.i}"]`).focus()}});
+$('#courses').addEventListener('click',e=>{const b=e.target.closest('button[data-c]');if(b){const id=courses[b.dataset.c].id;done[id]=!done[id];store.set('done',done);drawCourses();$(`#courses [data-c="${b.dataset.c}"]`)?.focus()}});
+drawCourses();
+const pc=['#D95C8A','#007A6E','#12324A','#B33F6A','#00665D'];
+$('#pathtitle').textContent=C['learning-path'].title||'';
+$('#path').innerHTML=(C['learning-path'].steps||[]).map((s,i)=>`<div class="step" style="--c:${pc[i%5]}"><span class="muted">${esc(s.when)}</span><h3 style="font-size:19px;margin:4px 0 0">${esc(s.title)}</h3></div>`).join('');
+
+/* directory */
+const ppl=C.people||[];const avc=['#D95C8A','#DDEFEA','#D8C6A5','#CFE8F3','#F7DCE6'];
+const sites=[...new Set(ppl.map(p=>p.site).filter(Boolean))];
+$('#ds').innerHTML+=sites.map(s=>`<option>${esc(s)}</option>`).join('');
+const drawPpl=()=>{const q=$('#dq').value.trim().toLowerCase(),s=$('#ds').value;
+ const r=ppl.filter(p=>(!s||p.site===s)&&(!q||[p.name,p.role,p.site,p.skills].join(' ').toLowerCase().includes(q)));
+ $('#dcount').textContent=`${r.length} ${r.length===1?'person':'people'} found. Sample people for a fictional company.`;
+ $('#people').innerHTML=r.map(p=>`<div class="card person"><div class="av" style="background:${avc[ppl.indexOf(p)%5]}" aria-hidden="true">${img(p.photo)?`<img src="${img(p.photo)}" alt="">`:esc(String(p.name||'').split(' ').map(w=>w[0]).join('').slice(0,2))}</div><div><b>${esc(p.name)}</b><div>${esc(p.role)}</div><div class="muted">${esc(p.site)} · ${esc(p.skills)}</div></div></div>`).join('')};
+$('#dq').addEventListener('input',drawPpl);$('#ds').addEventListener('change',drawPpl);drawPpl();
+
+/* design notes */
+$('#notes').innerHTML=(C['design-notes']||[]).map(n=>`<div class="note" style="--c:${col(n.colour,'#007A6E')}"><h3>${esc(n.title)}</h3><p style="margin:0">${esc(n.text)}</p></div>`).join('');
+$('#swatches').innerHTML=[['Deep Navy','#12324A','Header, footer, headings'],['Clear Teal','#007A6E','Buttons, progress'],['Sarah Pink','#D95C8A','Decoration, avatars'],['Warm Cream','#F6F1E8','Page background'],['Accessible Berry','#B33F6A','Accent text, microsite'],['Deep Teal','#00665D','Links'],['Pale Teal','#DDEFEA','Tags, hover'],['Blush Tint','#F7DCE6','Dates, wellbeing'],['Warm Sand','#D8C6A5','Hero wall'],['Mist Blue','#CFE8F3','Tech tags']].map(([n,h,u])=>`<div class="card" style="padding:0;overflow:hidden"><div style="height:64px;background:${h}"></div><div style="padding:12px 14px"><b>${n}</b><div class="muted">${h} · ${u}</div></div></div>`).join('');
+
+/* search */
+const index=[...news.map(n=>[n.title,'news','News']),...hubs.map((h,i)=>[h.title+': '+(h.summary||''),hubKeys[i],'Hub']),...ppl.map(p=>[p.name+', '+p.role,'directory','Person']),...courses.map(c=>[c.title,'learning','Course'])];
+let lastQ='';
+const runSearch=q=>{lastQ=q;const t=q.toLowerCase();const r=index.filter(i=>String(i[0]).toLowerCase().includes(t));
+ $('#sh').textContent=`Results for "${q}"`;
+ $('#sres').innerHTML=r.length?`<p class="muted">${r.length} results</p><ul class="list">${r.map(i=>`<li><span class="tag">${i[2]}</span><a href="#${i[1]}">${esc(i[0])}</a></li>`).join('')}</ul>`:'<p>No results. Try a name, a course or a topic such as "pay".</p>'};
+$('#sform').addEventListener('submit',e=>{e.preventDefault();const q=$('#q').value.trim();if(!q)return;runSearch(q);if(location.hash==='#search')route(true);else location.hash='search'});
+
+/* routing */
+const views=['home','news','hubs','wellbeing','learning','directory','showcase','search'];
+const show=(v,top)=>{document.querySelectorAll('.view').forEach(x=>x.hidden=x.id!=='v-'+v);
+ document.querySelectorAll('#nav a').forEach(a=>a.dataset.h===top?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+ document.title=$('#v-'+v).dataset.title+' · '+(S.site_name||'Intranet')};
+const route=e=>{let h=location.hash.slice(1);
+ if(h==='content'){$('#content').focus();return}
+ if(h.startsWith('wb-')){show('wellbeing','wellbeing');document.getElementById(h)?.scrollIntoView();return}
+ const hi=hubKeys.indexOf(h);
+ if(hi>-1){drawHub(hi);show('hub','hubs')}
+ else{if(!views.includes(h)||(h==='search'&&!lastQ))h='home';show(h,h==='search'?'':h)}
+ window.scrollTo(0,0);if(e)$('#content').focus({preventScroll:true})};
+addEventListener('hashchange',route);route();
+}
+}
+</script>
+</body>
+</html>

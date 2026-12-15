@@ -1,0 +1,107 @@
+[
+  {
+    "key": "people",
+    "title": "People and culture",
+    "summary": "Pay, leave, policies and the help you need through every stage of working here.",
+    "owner": "People team",
+    "colour": "#D95C8A",
+    "last_reviewed": "2026-12-02",
+    "tasks": [
+      {
+        "title": "Payslips and P60s",
+        "text": "View and download your pay documents.",
+        "link": ""
+      },
+      {
+        "title": "Book annual leave",
+        "text": "Check your balance and request time off.",
+        "link": ""
+      },
+      {
+        "title": "Policies",
+        "text": "Handbook, flexible working, family leave.",
+        "link": ""
+      },
+      {
+        "title": "Benefits",
+        "text": "Pension, cycle to work, discounts.",
+        "link": ""
+      }
+    ],
+    "faqs": [
+      "When is pay day in December?",
+      "How many leave days carry over?",
+      "Who do I talk to about a grievance?"
+    ]
+  },
+  {
+    "key": "operations",
+    "title": "Operations",
+    "summary": "Safety alerts, shift tools and depot standards, built for a phone in the yard.",
+    "owner": "Operations excellence",
+    "colour": "#007A6E",
+    "last_reviewed": "2026-11-20",
+    "tasks": [
+      {
+        "title": "My shifts",
+        "text": "See your rota and swap a shift.",
+        "link": ""
+      },
+      {
+        "title": "Report a hazard",
+        "text": "Two-minute form, photo optional.",
+        "link": ""
+      },
+      {
+        "title": "Depot standards",
+        "text": "5S, loading and yard safety guides.",
+        "link": ""
+      },
+      {
+        "title": "Vehicle checks",
+        "text": "Daily walk-round checklist.",
+        "link": ""
+      }
+    ],
+    "faqs": [
+      "How do I swap a shift?",
+      "What counts as a near miss?",
+      "Where are the yard speed limits?"
+    ]
+  },
+  {
+    "key": "it-help",
+    "title": "IT help",
+    "summary": "Fix common issues yourself, check service status or raise a ticket.",
+    "owner": "Digital workplace",
+    "colour": "#12324A",
+    "last_reviewed": "2026-12-08",
+    "tasks": [
+      {
+        "title": "Reset my password",
+        "text": "Self-service reset in two minutes.",
+        "link": ""
+      },
+      {
+        "title": "Service status",
+        "text": "All systems running normally.",
+        "link": ""
+      },
+      {
+        "title": "Raise a ticket",
+        "text": "For anything the guides do not fix.",
+        "link": ""
+      },
+      {
+        "title": "Scanner guides",
+        "text": "Handheld scanner how-to videos.",
+        "link": ""
+      }
+    ],
+    "faqs": [
+      "My scanner will not connect to Wi-Fi",
+      "How do I set up multi-factor sign-in?",
+      "Can I use Teams on my own phone?"
+    ]
+  }
+]

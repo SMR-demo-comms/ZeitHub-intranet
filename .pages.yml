@@ -1,0 +1,190 @@
+# Pages CMS configuration: https://pagescms.org/docs
+# Sign in at https://app.pagescms.org with GitHub and open this repository.
+media:
+  input: images
+  output: images
+
+content:
+  - name: site
+    label: Home page and site settings
+    type: file
+    path: content/site.json
+    fields:
+      - { name: site_name, label: Site name, type: string }
+      - { name: company, label: Company name, type: string }
+      - { name: user_name, label: Signed-in user shown in the header, type: string }
+      - { name: hero_title, label: Home page headline, type: string }
+      - { name: hero_text, label: Home page intro, type: text }
+      - name: spotlight
+        label: Colleague spotlight
+        type: object
+        fields:
+          - { name: initials, label: Initials, type: string }
+          - { name: title, label: Heading, type: string }
+          - { name: text, label: Story, type: text }
+      - name: stats
+        label: Key figures
+        type: object
+        list: true
+        fields:
+          - { name: value, label: Figure, type: string }
+          - { name: label, label: Label, type: string }
+      - name: quick_links
+        label: Quick links
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Title, type: string }
+          - { name: link, label: "Link (page name such as people, or a full https:// address)", type: string }
+          - name: icon
+            label: Icon
+            type: select
+            options: { values: [pay, leave, shift, safe, it, learn, link] }
+      - { name: footer_text, label: Footer text, type: text }
+      - { name: accessibility_contact, label: Accessibility contact, type: string }
+
+  - name: news
+    label: News
+    type: file
+    path: content/news.json
+    list: true
+    fields:
+      - { name: title, label: Headline, type: string, required: true }
+      - name: category
+        label: Category
+        type: select
+        options: { values: [Company, Safety, People, Technology, Colleague stories] }
+      - { name: date, label: Date, type: date }
+      - { name: summary, label: Summary, type: text }
+      - { name: image, label: Image (optional), type: image }
+
+  - name: events
+    label: Events
+    type: file
+    path: content/events.json
+    list: true
+    fields:
+      - { name: title, label: Event, type: string, required: true }
+      - { name: date, label: Date, type: date }
+      - { name: details, label: Time and place, type: string }
+
+  - name: poll
+    label: Pulse poll
+    type: file
+    path: content/poll.json
+    fields:
+      - { name: question, label: Question, type: string }
+      - { name: responses, label: Number of responses shown, type: number }
+      - name: options
+        label: Answers
+        type: object
+        list: true
+        fields:
+          - { name: label, label: Answer, type: string }
+          - { name: percent, label: Percent shown after voting, type: number }
+
+  - name: hubs
+    label: Department hubs
+    type: file
+    path: content/hubs.json
+    list: true
+    fields:
+      - { name: key, label: "Page address (lowercase, hyphens, e.g. finance)", type: string, required: true }
+      - { name: title, label: Hub name, type: string, required: true }
+      - { name: summary, label: Summary, type: text }
+      - { name: owner, label: Page owner, type: string }
+      - name: colour
+        label: Hub colour
+        type: select
+        options:
+          values:
+            - { value: "#12324A", label: Deep Navy }
+            - { value: "#007A6E", label: Clear Teal }
+            - { value: "#D95C8A", label: Sarah Pink }
+            - { value: "#B33F6A", label: Accessible Berry }
+            - { value: "#00665D", label: Deep Teal }
+            - { value: "#52606D", label: Slate }
+      - { name: last_reviewed, label: Last reviewed, type: date }
+      - name: tasks
+        label: Top tasks
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Task, type: string }
+          - { name: text, label: Description, type: string }
+          - { name: link, label: "Link (optional: page name or https:// address)", type: string }
+      - { name: faqs, label: Common questions, type: string, list: true }
+
+  - name: wellbeing
+    label: Wellbeing microsite
+    type: file
+    path: content/wellbeing.json
+    fields:
+      - { name: title, label: Headline, type: string }
+      - { name: intro, label: Intro, type: text }
+      - name: sections
+        label: Sections
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Title, type: string }
+          - { name: text, label: Text, type: text }
+          - name: colour
+            label: Colour
+            type: select
+            options: { values: ["#B33F6A", "#007A6E", "#12324A", "#00665D"] }
+      - { name: help_title, label: Help banner heading, type: string }
+      - { name: help_text, label: Help banner text, type: text }
+      - { name: phone, label: Phone line, type: string }
+      - { name: text_line, label: Text line, type: string }
+
+  - name: courses
+    label: Training courses
+    type: file
+    path: content/courses.json
+    list: true
+    fields:
+      - { name: id, label: "Short ID (unique, no spaces)", type: string, required: true }
+      - { name: title, label: Course title, type: string, required: true }
+      - name: type
+        label: Type
+        type: select
+        options: { values: [Required, Leadership, Skills] }
+      - { name: minutes, label: Length in minutes, type: number }
+      - { name: due, label: Due date (required courses), type: date }
+
+  - name: learning-path
+    label: Learning path
+    type: file
+    path: content/learning-path.json
+    fields:
+      - { name: title, label: Title, type: string }
+      - name: steps
+        label: Steps
+        type: object
+        list: true
+        fields:
+          - { name: when, label: When, type: string }
+          - { name: title, label: Step, type: string }
+
+  - name: people
+    label: People directory
+    type: file
+    path: content/people.json
+    list: true
+    fields:
+      - { name: name, label: Name, type: string, required: true }
+      - { name: role, label: Role, type: string }
+      - { name: site, label: Site, type: string }
+      - { name: skills, label: Skills, type: string }
+      - { name: photo, label: Photo (optional), type: image }
+
+  - name: design-notes
+    label: Design notes (for interviewers)
+    type: file
+    path: content/design-notes.json
+    list: true
+    fields:
+      - { name: title, label: Title, type: string }
+      - { name: text, label: Note, type: text }
+      - { name: colour, label: Colour (hex), type: string }

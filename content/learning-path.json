@@ -1,0 +1,25 @@
+{
+  "title": "Learning path: new team leader",
+  "steps": [
+    {
+      "when": "Week 1",
+      "title": "Shadow a shift lead"
+    },
+    {
+      "when": "Week 2",
+      "title": "Giving useful feedback"
+    },
+    {
+      "when": "Month 1",
+      "title": "Coaching conversations"
+    },
+    {
+      "when": "Month 2",
+      "title": "Lead your first team brief"
+    },
+    {
+      "when": "Month 3",
+      "title": "Review with your manager"
+    }
+  ]
+}

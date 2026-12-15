@@ -1,0 +1,22 @@
+{
+  "question": "How clear are this quarter's priorities for your team?",
+  "responses": 1284,
+  "options": [
+    {
+      "label": "Very clear",
+      "percent": 46
+    },
+    {
+      "label": "Mostly clear",
+      "percent": 31
+    },
+    {
+      "label": "Not very clear",
+      "percent": 15
+    },
+    {
+      "label": "Not at all clear",
+      "percent": 8
+    }
+  ]
+}

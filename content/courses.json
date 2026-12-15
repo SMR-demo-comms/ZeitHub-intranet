@@ -1,0 +1,58 @@
+[
+  {
+    "id": "hs",
+    "title": "Health and safety essentials",
+    "type": "Required",
+    "minutes": 25,
+    "due": "2026-12-20"
+  },
+  {
+    "id": "mh",
+    "title": "Manual handling refresher",
+    "type": "Required",
+    "minutes": 15,
+    "due": "2027-01-10"
+  },
+  {
+    "id": "gd",
+    "title": "Data protection basics",
+    "type": "Required",
+    "minutes": 20,
+    "due": "2027-01-31"
+  },
+  {
+    "id": "eq",
+    "title": "Inclusion at work",
+    "type": "Required",
+    "minutes": 30,
+    "due": "2027-02-14"
+  },
+  {
+    "id": "fb",
+    "title": "Giving useful feedback",
+    "type": "Leadership",
+    "minutes": 40,
+    "due": ""
+  },
+  {
+    "id": "cc",
+    "title": "Coaching conversations",
+    "type": "Leadership",
+    "minutes": 45,
+    "due": ""
+  },
+  {
+    "id": "xl",
+    "title": "Excel for depot reporting",
+    "type": "Skills",
+    "minutes": 60,
+    "due": ""
+  },
+  {
+    "id": "fl",
+    "title": "Forklift theory refresher",
+    "type": "Skills",
+    "minutes": 35,
+    "due": ""
+  }
+]

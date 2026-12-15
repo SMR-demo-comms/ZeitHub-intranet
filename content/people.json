@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Ayesha Khan",
+    "role": "Internal comms manager",
+    "site": "Head office",
+    "skills": "comms, writing, SharePoint",
+    "photo": ""
+  },
+  {
+    "name": "Jide Okafor",
+    "role": "Night shift lead",
+    "site": "Leeds",
+    "skills": "forklift, rotas, training",
+    "photo": ""
+  },
+  {
+    "name": "Sophie Turner",
+    "role": "Payroll advisor",
+    "site": "Head office",
+    "skills": "payroll, pensions",
+    "photo": ""
+  },
+  {
+    "name": "Marek Nowak",
+    "role": "Fleet engineer",
+    "site": "Bristol",
+    "skills": "vehicles, safety checks",
+    "photo": ""
+  },
+  {
+    "name": "Priya Shah",
+    "role": "HR business partner",
+    "site": "Leeds",
+    "skills": "employee relations, policy",
+    "photo": ""
+  },
+  {
+    "name": "Tom Hughes",
+    "role": "IT service desk",
+    "site": "Head office",
+    "skills": "scanners, Teams, passwords",
+    "photo": ""
+  },
+  {
+    "name": "Grace Mensah",
+    "role": "Health and safety lead",
+    "site": "Birmingham",
+    "skills": "risk assessment, first aid",
+    "photo": ""
+  },
+  {
+    "name": "Liam Carter",
+    "role": "Warehouse operative",
+    "site": "Birmingham",
+    "skills": "picking, forklift",
+    "photo": ""
+  },
+  {
+    "name": "Hannah Price",
+    "role": "Learning designer",
+    "site": "Head office",
+    "skills": "e-learning, coaching",
+    "photo": ""
+  },
+  {
+    "name": "Owen Davies",
+    "role": "Transport planner",
+    "site": "Bristol",
+    "skills": "routing, Excel",
+    "photo": ""
+  }
+]

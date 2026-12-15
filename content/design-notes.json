@@ -1,0 +1,42 @@
+[
+  {
+    "title": "Audience",
+    "text": "Two thirds of colleagues work in depots and vehicles, often on a phone. Top tasks sit in the first screen, every hub leads with tasks rather than text, and the nav collapses to a scrolling row on small screens.",
+    "colour": "#007A6E"
+  },
+  {
+    "title": "Goals",
+    "text": "Cut time to find pay, leave and shift information; raise frontline reach; make training completion visible. Each goal has a matching component here: quick links, hub top tasks, the training progress bar.",
+    "colour": "#12324A"
+  },
+  {
+    "title": "Engagement",
+    "text": "Pulse poll, event RSVPs, colleague spotlight and filterable news give people a reason to return weekly, not just when something breaks.",
+    "colour": "#B33F6A"
+  },
+  {
+    "title": "Analytics",
+    "text": "In SharePoint these map to page views, search terms with no result, poll response rates and course completions in Viva Learning, reported monthly to hub owners.",
+    "colour": "#00665D"
+  },
+  {
+    "title": "Accessibility",
+    "text": "Skip link, landmarks, visible focus, 44px targets, live regions for filters, reduced-motion support and a dark mode. Pink is decorative only; text uses Accessible Berry and Deep Teal, which pass AA contrast.",
+    "colour": "#A63D40"
+  },
+  {
+    "title": "Differentiators",
+    "text": "A wellbeing microsite with its own sub-brand, a guided learning path for new leaders, and named owners with review dates on every hub.",
+    "colour": "#52606D"
+  },
+  {
+    "title": "Governance",
+    "text": "Each hub follows one template, has a named owner and a six-month review. Content is edited through a CMS with every change versioned in Git.",
+    "colour": "#D95C8A"
+  },
+  {
+    "title": "Built on",
+    "text": "A static site on GitHub Pages, edited through Pages CMS, mirroring a SharePoint communication site with Viva Connections. Brand: the Canva colour palette, DM Serif Display for headings and Inter for text.",
+    "colour": "#1F2933"
+  }
+]
