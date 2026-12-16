@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Meridian Hub intranet</title>
-<meta name="claude:search" content="A demo company intranet called Meridian Hub for a fictional logistics firm, built as an interview showcase, dyslexia-friendly and editable through a CMS with a page builder. Visitors move between a landing page, news, department hubs, a wellbeing microsite, a training portal with course progress, a staff directory and design notes. It uses deep navy, teal, berry pink and warm cream with Lexend and Atkinson Hyperlegible type and soft wave shapes, like a SharePoint or Viva Connections home site.">
+<meta name="claude:search" content="A demo company intranet called Meridian Hub for a fictional logistics firm, built as an interview showcase, dyslexia-friendly and editable through a CMS with a page builder. Visitors move between a landing page, news, department hubs, a wellbeing microsite, a training portal with course progress, a staff directory and design notes. It uses deep navy, teal, berry pink and warm cream with rounded Nunito headings, Atkinson Hyperlegible Next text and soft wave shapes, like a SharePoint or Viva Connections home site.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Lexend:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;700&family=Nunito:wght@700;800&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;
 --navy:#12324A;--teal:#007A6E;--dteal:#00665D;--pink:#D95C8A;--berry:#B33F6A;--claret:#A63D40;--charcoal:#1F2933;--slate:#52606D;
@@ -18,11 +18,11 @@
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:80px}
-:root{--body:"Atkinson Hyperlegible",Verdana,Arial,sans-serif;--disp:Lexend,Verdana,Arial,sans-serif}
+:root{--body:"Atkinson Hyperlegible Next","Atkinson Hyperlegible",Verdana,Arial,sans-serif;--disp:Nunito,Verdana,Arial,sans-serif}
 body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 var(--body);letter-spacing:.02em;word-spacing:.08em;overflow-x:clip}
 html.lg body{zoom:1.15}html.sp body{letter-spacing:.06em;word-spacing:.18em;line-height:1.9}html.sp p{max-width:60ch}
 em,i{font-style:normal}button,input,select{letter-spacing:inherit;word-spacing:inherit}
-h1,h2,h3{font-family:var(--disp);font-weight:600;color:var(--head);line-height:1.2;letter-spacing:0;margin:0 0 .5em}
+h1,h2,h3{font-family:var(--disp);font-weight:800;color:var(--head);line-height:1.2;letter-spacing:0;margin:0 0 .5em}
 h1{font-size:clamp(32px,4.4vw,48px)}h2{font-size:clamp(25px,3vw,32px)}h3{font-size:21px}
 p{margin:0 0 1em;max-width:68ch}
 a{color:var(--link);text-underline-offset:3px}
@@ -35,7 +35,7 @@ img,svg{max-width:100%}
 /* top bar */
 header.top{background:#12324A;color:#F6F1E8;position:sticky;top:0;z-index:5}
 .bar{display:flex;align-items:center;gap:16px;min-height:64px;flex-wrap:wrap}
-.logo{display:flex;align-items:center;gap:10px;color:#F6F1E8;text-decoration:none;font-family:var(--disp);font-weight:600;font-size:22px}
+.logo{display:flex;align-items:center;gap:10px;color:#F6F1E8;text-decoration:none;font-family:var(--disp);font-weight:800;font-size:24px}
 .search{flex:1;display:flex;max-width:420px;margin-inline-start:auto}
 .search input{flex:1;font:inherit;font-size:16px;border:0;border-radius:22px 0 0 22px;padding:10px 16px;background:#F6F1E8;color:#1F2933;min-height:44px}
 .search button{border:0;border-radius:0 22px 22px 0;background:#007A6E;color:#fff;padding:0 18px;font:600 15px var(--body);cursor:pointer}
@@ -71,7 +71,7 @@ nav.main a:hover{background:var(--pteal)}
 .navyband h2,.navyband h3{color:#F6F1E8}.navyband p{color:#dce6ee}
 .navyband a{color:#9fe3d8}
 .figs{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr))}
-.fig b{display:block;font-family:var(--disp);font-size:42px;font-weight:600;color:#F7DCE6;line-height:1}
+.fig b{display:block;font-family:var(--disp);font-size:46px;font-weight:800;color:#F7DCE6;line-height:1}
 .list{list-style:none;margin:0;padding:0}
 .list li{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}
 .date{flex:none;width:56px;text-align:center;border-radius:12px;background:var(--blush);color:var(--accent);padding:6px 0;font-weight:700;line-height:1.1}
