@@ -11,10 +11,10 @@
 <style>
 :root{color-scheme:light dark;
 --navy:#12324A;--teal:#007A6E;--dteal:#00665D;--pink:#D95C8A;--berry:#B33F6A;--claret:#A63D40;--charcoal:#1F2933;--slate:#52606D;
---bg:light-dark(#F6F1E8,#0d2131);--card:light-dark(#ffffff,#15344b);--ink:light-dark(#1F2933,#F6F1E8);--soft:light-dark(#52606D,#c6d2dc);
+--bg:light-dark(#F6F1E8,#12181e);--card:light-dark(#ffffff,#26313b);--ink:light-dark(#1F2933,#F6F1E8);--soft:light-dark(#52606D,#c6d2dc);
 --head:light-dark(#1F2933,#F6F1E8);--acc2:light-dark(#12324A,#CFE8F3);--link:light-dark(#00665D,#7fd3c6);--accent:light-dark(#B33F6A,#f39ab9);--onblush:light-dark(#8E2F55,#f7c3d6);
 --pteal:light-dark(#DDEFEA,#123f3d);--blush:light-dark(#F7DCE6,#4a2335);--sand:light-dark(#D8C6A5,#5a4c35);--mist:light-dark(#CFE8F3,#183e55);
---line:light-dark(#e3d9c8,#2a4a62);--wall:light-dark(#efe5d4,#16324a)}
+--line:light-dark(#e3d9c8,#3a4651);--wall:light-dark(#efe5d4,#16324a)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:80px}
@@ -40,11 +40,11 @@ header.top{background:#1F2933;color:#F6F1E8;position:sticky;top:0;z-index:5}
 .search input{flex:1;font:inherit;font-size:16px;border:0;border-radius:22px 0 0 22px;padding:10px 16px;background:#F6F1E8;color:#1F2933;min-height:44px}
 .search button{border:0;border-radius:0 22px 22px 0;background:#007A6E;color:#fff;padding:0 18px;font:600 15px var(--body);cursor:pointer}
 .me{width:40px;height:40px;border-radius:50%;background:#D95C8A;color:#12324A;display:grid;place-items:center;font-weight:700}
-nav.main{background:light-dark(#fff,#0b1b28);border-bottom:1px solid var(--line)}
+nav.main{background:#1F2933;border-top:1px solid #52606D}
 nav.main ul{list-style:none;margin:0;padding:0;display:flex;gap:4px;overflow-x:auto}
-nav.main a{display:block;padding:14px 14px;color:var(--ink);text-decoration:none;font-weight:500;white-space:nowrap;border-bottom:3px solid transparent}
-nav.main a[aria-current=page]{border-color:var(--accent);color:var(--head);font-weight:700}
-nav.main a:hover{background:var(--pteal)}
+nav.main a{display:block;padding:14px 14px;color:#F6F1E8;text-decoration:none;font-weight:500;white-space:nowrap;border-bottom:3px solid transparent}
+nav.main a[aria-current=page]{border-color:#D95C8A;color:#fff;font-weight:700}
+nav.main a:hover{background:#52606D}
 /* hero */
 .hero{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);align-items:center;gap:24px;padding-top:clamp(24px,4vw,48px)}
 .hero p.lead{font-size:18px;color:var(--soft)}
@@ -86,7 +86,10 @@ nav.main a:hover{background:var(--pteal)}
 .chip[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
 :root[data-theme=dark] .chip[aria-pressed=true]{background:#F6F1E8;color:#12324A}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) .chip[aria-pressed=true]{background:#F6F1E8;color:#12324A}}
-.pagehead{background:var(--wall);position:relative;overflow:hidden}
+.pagehead{background:#1F2933;color:#F6F1E8;position:relative;overflow:hidden}
+.pagehead h1{color:#F6F1E8}.pagehead p{color:#dce3ea}.pagehead .crumb,.pagehead .crumb a{color:#c3ccd5}.pagehead .byline{color:#dce3ea}
+.heroband{background:#1F2933}.heroband h1{color:#F6F1E8}.heroband .hero p.lead,.heroband #greet{color:#dce3ea}.heroband .btn.alt{color:#F6F1E8;border-color:#F6F1E8}
+.navyband{background:#52606D !important}
 .pagehead .wrap{position:relative;z-index:1;padding-block:clamp(28px,5vw,60px)}
 .pagehead svg.deco{position:absolute;right:0;bottom:0;width:min(46%,520px);height:100%}
 .crumb{font-size:14px;color:var(--soft);margin-bottom:8px}
@@ -175,7 +178,7 @@ figure{margin:0}figcaption{font-size:15px;color:var(--soft);margin-top:8px}
 <p id="loading">Loading the intranet…</p>
 
 <section class="view" id="v-home" data-title="Home" hidden>
- <div style="background:var(--wall)">
+ <div class="heroband">
  <div class="wrap hero">
   <div>
    <p class="muted" id="greet"></p>
@@ -221,7 +224,7 @@ figure{margin:0}figcaption{font-size:15px;color:var(--soft);margin-top:8px}
    </aside>
   </div>
  </div>
- <div class="navyband band"><div class="wrap"><h2>Our year so far</h2><div class="figs" id="figs"></div><p class="sample" style="color:#b9c7d3;margin-top:18px">Sample figures for a fictional company.</p></div></div>
+ <div class="navyband band"><div class="wrap"><h2>Our year so far</h2><div class="figs" id="figs"></div><p class="sample" style="color:#e6ebef;margin-top:18px">Sample figures for a fictional company.</p></div></div>
  <div class="wrap band">
   <div class="g2">
    <div class="card" style="display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:center;background:var(--pteal)">
@@ -260,7 +263,7 @@ figure{margin:0}figcaption{font-size:15px;color:var(--soft);margin-top:8px}
 </section>
 
 <section class="view" id="v-learning" data-title="Training portal" hidden>
- <div class="pagehead" style="background:var(--pteal)"><div class="wrap"><p class="crumb"><a href="#home">Home</a> / Training portal</p><h1>Training portal</h1><p>Your required courses, learning paths and progress. Mark a course complete to see your progress update.</p></div></div>
+ <div class="pagehead"><div class="wrap"><p class="crumb"><a href="#home">Home</a> / Training portal</p><h1>Training portal</h1><p>Your required courses, learning paths and progress. Mark a course complete to see your progress update.</p></div></div>
  <div class="wrap band">
   <div class="g2">
    <div class="card"><h3>My required training</h3><p class="muted" id="progtext"></p><div class="progress" role="progressbar" aria-label="Required training complete" id="progbar" aria-valuemin="0" aria-valuemax="100"><i></i></div></div>
@@ -287,7 +290,7 @@ figure{margin:0}figcaption{font-size:15px;color:var(--soft);margin-top:8px}
 </section>
 
 <section class="view" id="v-showcase" data-title="Design notes" hidden>
- <div class="pagehead" style="background:var(--mist)"><div class="wrap"><p class="crumb"><a href="#home">Home</a> / Design notes</p><h1>How this intranet was designed</h1><p>A guide for interviewers: the decisions behind each part of this demo, and where they come from in the strategy.</p></div></div>
+ <div class="pagehead"><div class="wrap"><p class="crumb"><a href="#home">Home</a> / Design notes</p><h1>How this intranet was designed</h1><p>A guide for interviewers: the decisions behind each part of this demo, and where they come from in the strategy.</p></div></div>
  <div class="wrap band"><div class="grid" id="notes"></div>
  <h2 style="margin-top:40px">Colour palette in use</h2>
  <div class="grid" id="swatches" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr))"></div></div>
@@ -459,7 +462,7 @@ $('#dq').addEventListener('input',drawPpl);$('#ds').addEventListener('change',dr
 
 /* design notes */
 $('#notes').innerHTML=(C['design-notes']||[]).map(n=>`<div class="note" style="--c:${col(n.colour,'#007A6E')}"><h3>${esc(n.title)}</h3><p style="margin:0">${esc(n.text)}</p></div>`).join('');
-$('#swatches').innerHTML=[['Charcoal Ink','#1F2933','Header, footer, main headings, text'],['Deep Navy','#12324A','Accent: section headings, selected filters, secondary buttons, globe'],['Clear Teal','#007A6E','Buttons, progress'],['Sarah Pink','#D95C8A','Decoration, avatars'],['Warm Cream','#F6F1E8','Page background'],['Accessible Berry','#B33F6A','Accent text, microsite'],['Deep Teal','#00665D','Links'],['Pale Teal','#DDEFEA','Tags, hover'],['Blush Tint','#F7DCE6','Dates, wellbeing'],['Warm Sand','#D8C6A5','Hero wall'],['Mist Blue','#CFE8F3','Tech tags']].map(([n,h,u])=>`<div class="card" style="padding:0;overflow:hidden"><div style="height:64px;background:${h}"></div><div style="padding:12px 14px"><b>${n}</b><div class="muted">${h} · ${u}</div></div></div>`).join('');
+$('#swatches').innerHTML=[['Charcoal Ink','#1F2933','Primary: header, menu, page banners, home hero, footer, text'],['Slate','#52606D','Accent: figures band, menu hover and divider, secondary text'],['Deep Navy','#12324A','Accent: section headings, selected filters, secondary buttons, globe'],['Clear Teal','#007A6E','Buttons, progress'],['Sarah Pink','#D95C8A','Decoration, avatars'],['Warm Cream','#F6F1E8','Page background'],['Accessible Berry','#B33F6A','Accent text, microsite'],['Deep Teal','#00665D','Links'],['Pale Teal','#DDEFEA','Tags, hover'],['Blush Tint','#F7DCE6','Dates, wellbeing'],['Warm Sand','#D8C6A5','Hero wall'],['Mist Blue','#CFE8F3','Tech tags']].map(([n,h,u])=>`<div class="card" style="padding:0;overflow:hidden"><div style="height:64px;background:${h}"></div><div style="padding:12px 14px"><b>${n}</b><div class="muted">${h} · ${u}</div></div></div>`).join('');
 
 /* custom pages */
 const drawPage=i=>{const p=pages[i];$('#pgcrumb').textContent=p.title;$('#pgtitle').textContent=p.title;$('#pgintro').textContent=p.intro||'';

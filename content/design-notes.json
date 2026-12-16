@@ -36,7 +36,7 @@
   },
   {
     "title": "Built on",
-    "text": "A static site on GitHub Pages, edited through Pages CMS, mirroring a SharePoint communication site with Viva Connections. Brand: the Canva colour palette, with Charcoal Ink as the primary colour (header, footer, main headings, body text) and Deep Navy as the accent (section headings, selected filters, secondary buttons and the globe). Fonts, both free under the SIL Open Font License: Plus Jakarta Sans for headings, for a polished, modern look, and Atkinson Hyperlegible Next for body text, designed by the Braille Institute so that similar letters such as b, d, I, l and 1 are easy to tell apart.",
+    "text": "A static site on GitHub Pages, edited through Pages CMS, mirroring a SharePoint communication site with Viva Connections. Brand: the Canva colour palette, with Charcoal Ink as the dominant colour (header, menu, page banners, home hero, footer and text), and Slate and Deep Navy as accents (figures band, menu hover, section headings, selected filters, the globe). Fonts, both free under the SIL Open Font License: Plus Jakarta Sans for headings, for a polished, modern look, and Atkinson Hyperlegible Next for body text, designed by the Braille Institute so that similar letters such as b, d, I, l and 1 are easy to tell apart.",
     "colour": "#1F2933"
   }
 ]
