@@ -21,7 +21,7 @@
   },
   {
     "title": "Accessibility",
-    "text": "Dyslexia-friendly by default, following the British Dyslexia Association style guide: sans-serif fonts, 18px body text, 1.6 line spacing, slightly wider letter and word spacing, a cream background instead of bright white, left-aligned text and no italics. A reading options button adds larger text and extra spacing. Also: skip link, landmarks, visible focus, 44px targets, live regions, reduced motion and a dark mode. Pink is decorative only; text uses Accessible Berry and Deep Teal, which pass AA contrast.",
+    "text": "Dyslexia-friendly by default, following the British Dyslexia Association style guide: sans-serif fonts, 18px body text, 1.6 line spacing, slightly wider letter and word spacing, a cream background instead of bright white, left-aligned text and no italics. A reading options button adds larger text and extra spacing. Also: skip link, landmarks, visible focus, 44px targets, live regions, reduced motion and a dark mode. Pink is decorative only. Every text colour pairing passes WCAG AA: charcoal on cream is 13:1, navy on cream 11.8:1, links 6.1:1, and berry text on blush tints is darkened to 6:1.",
     "colour": "#A63D40"
   },
   {
@@ -36,7 +36,7 @@
   },
   {
     "title": "Built on",
-    "text": "A static site on GitHub Pages, edited through Pages CMS, mirroring a SharePoint communication site with Viva Connections. Brand: the Canva colour palette. Fonts, both free under the SIL Open Font License: Plus Jakarta Sans for headings, for a polished, modern look, and Atkinson Hyperlegible Next for body text, designed by the Braille Institute so that similar letters such as b, d, I, l and 1 are easy to tell apart.",
+    "text": "A static site on GitHub Pages, edited through Pages CMS, mirroring a SharePoint communication site with Viva Connections. Brand: the Canva colour palette, with Charcoal Ink as the primary colour (header, footer, main headings, body text) and Deep Navy as the accent (section headings, selected filters, secondary buttons and the globe). Fonts, both free under the SIL Open Font License: Plus Jakarta Sans for headings, for a polished, modern look, and Atkinson Hyperlegible Next for body text, designed by the Braille Institute so that similar letters such as b, d, I, l and 1 are easy to tell apart.",
     "colour": "#1F2933"
   }
 ]

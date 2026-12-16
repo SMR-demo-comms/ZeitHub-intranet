@@ -54,7 +54,7 @@ The site follows the British Dyslexia Association style guide:
 
 ## Brand
 
-Colours come from the Canva palette: Deep Navy `#12324A`, Clear Teal `#007A6E`, Sarah Pink `#D95C8A`, Warm Cream `#F6F1E8`, Accessible Berry `#B33F6A`, Deep Teal `#00665D`, plus the tints. Sarah Pink is decoration only. Text and buttons use Berry and Deep Teal so they pass WCAG AA contrast. Headings use Plus Jakarta Sans and body text uses Atkinson Hyperlegible Next.
+Colours come from the Canva palette. **Charcoal Ink `#1F2933` is the primary colour** (header, footer, main headings, text) and **Deep Navy `#12324A` is the accent** (section headings, selected filters, secondary buttons, the globe). Also Clear Teal `#007A6E`, Sarah Pink `#D95C8A`, Warm Cream `#F6F1E8`, Accessible Berry `#B33F6A`, Deep Teal `#00665D`, plus the tints. Sarah Pink is decoration only. Text and buttons use Berry and Deep Teal so they pass WCAG AA contrast. Headings use Plus Jakarta Sans and body text uses Atkinson Hyperlegible Next.
 
 ## Run it locally
 
