@@ -175,7 +175,7 @@ figure{margin:0}figcaption{font-size:15px;color:var(--soft);margin-top:8px}
    <p class="lead" data-t="hero_text"></p>
    <div class="btns"><a class="btn" href="#learning">Continue my training</a><a class="btn alt" href="#directory">Find a colleague</a></div>
   </div>
-  <div class="art"><svg viewBox="0 0 520 420" role="img" aria-label="Illustration of a stack of pink, teal and navy books with a cream mug and a plant in a vase">
+  <div class="art" id="heroart"><svg viewBox="0 0 520 420" role="img" aria-label="Illustration of a stack of pink, teal and navy books with a cream mug and a plant in a vase">
 <defs><linearGradient id="wl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="var(--wall)"/><stop offset="1" stop-color="var(--sand)"/></linearGradient>
 <clipPath id="arch"><path d="M80 420V170C80 70 170 10 290 10S520 70 520 170V420z"/></clipPath></defs>
 <path d="M60 420V160C60 60 160 0 290 0S520 60 520 160V420z" fill="#007A6E"/>
@@ -359,6 +359,7 @@ const href=l=>/^https:\/\//.test(l||'')?esc(l):'#'+key(l||'home');
 $('#quick').innerHTML=(S.quick_links||[]).map(q=>`<a href="${href(q.link)}">${img(q.icon_image)?`<img src="${img(q.icon_image)}" alt="" width="28" height="28">`:icon(ic[q.icon]||ic.link)}${esc(q.title)}</a>`).join('');
 
 /* spotlight + teaser */
+if(img(S.hero_image))$('#heroart').innerHTML=`<img src="${img(S.hero_image)}" alt="${esc(S.hero_image_alt)}" style="display:block;width:100%;height:auto">`;
 $('#spi').textContent=S.spotlight?.initials||'';$('#spt').textContent=S.spotlight?.title||'';$('#spx').textContent=S.spotlight?.text||'';
 $('#wbteaser').textContent=C.wellbeing.title||'';$('#wbteasertext').textContent=C.wellbeing.intro||'';
 $('#figs').innerHTML=(S.stats||[]).map(s=>`<div class="fig"><b>${esc(s.value)}</b>${esc(s.label)}</div>`).join('');

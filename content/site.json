@@ -4,6 +4,8 @@
   "user_name": "Ayesha Khan",
   "hero_title": "Everything you need to do your best work, in one place.",
   "hero_text": "News from across our depots, the tools you use every shift, and the people who can help.",
+  "hero_image": "images/hero-globe-clock.svg",
+  "hero_image_alt": "A navy globe with teal continents, circled by a pink orbit, with a cream clock face in front of it",
   "spotlight": {
     "initials": "JO",
     "title": "Jide Okafor, night shift lead, Leeds depot",

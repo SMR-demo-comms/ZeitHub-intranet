@@ -91,6 +91,8 @@ content:
       - { name: user_name, label: Signed-in user shown in the header, type: string }
       - { name: hero_title, label: Home page headline, type: string }
       - { name: hero_text, label: Home page intro, type: text }
+      - { name: hero_image, label: "Home page image (leave empty for the built-in illustration)", type: image }
+      - { name: hero_image_alt, label: Home page image alt text, type: string }
       - name: spotlight
         label: Colleague spotlight
         type: object
