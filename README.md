@@ -39,14 +39,14 @@ A static intranet demo built for an interview showcase. It runs on GitHub Pages,
 
 The site follows the British Dyslexia Association style guide:
 
-- Sans-serif fonts, both free under the SIL Open Font License (no licence needed): **Nunito** for headings, with rounded, open letters, and **Atkinson Hyperlegible Next** for body text, designed by the Braille Institute so that similar letters (b/d, I/l/1) are easy to tell apart.
+- Sans-serif fonts, both free under the SIL Open Font License (no licence needed): **Plus Jakarta Sans** for headings, for a polished, modern look, and **Atkinson Hyperlegible Next** for body text, designed by the Braille Institute so that similar letters (b/d, I/l/1) are easy to tell apart.
 - 18px body text, 1.6 line spacing, slightly wider letter and word spacing.
 - Cream background rather than bright white, left-aligned text, no italics and no all-caps.
 - The **Aa** button in the header lets each reader switch on larger text and extra spacing. The browser remembers the choice.
 
 ## Brand
 
-Colours come from the Canva palette: Deep Navy `#12324A`, Clear Teal `#007A6E`, Sarah Pink `#D95C8A`, Warm Cream `#F6F1E8`, Accessible Berry `#B33F6A`, Deep Teal `#00665D`, plus the tints. Sarah Pink is decoration only. Text and buttons use Berry and Deep Teal so they pass WCAG AA contrast. Headings use Nunito and body text uses Atkinson Hyperlegible Next.
+Colours come from the Canva palette: Deep Navy `#12324A`, Clear Teal `#007A6E`, Sarah Pink `#D95C8A`, Warm Cream `#F6F1E8`, Accessible Berry `#B33F6A`, Deep Teal `#00665D`, plus the tints. Sarah Pink is decoration only. Text and buttons use Berry and Deep Teal so they pass WCAG AA contrast. Headings use Plus Jakarta Sans and body text uses Atkinson Hyperlegible Next.
 
 ## Run it locally
 
