@@ -24,7 +24,7 @@
 <circle cx="290" cy="200" r="130" fill="url(#shade)"/>
 <circle cx="290" cy="200" r="129" fill="none" stroke="#CFE8F3" stroke-opacity=".35" stroke-width="2"/>
 <path d="M88.4 271.5A212 58 -18 0 0 491.6 140.5" fill="none" stroke="url(#strapF)" stroke-width="9"/>
-<g transform="translate(286.7 267.7) rotate(-18)">
+<g transform="translate(300.7 273.7) rotate(-18) scale(.74)">
 <circle cx="6" cy="10" r="62" fill="#081a28" opacity=".45" filter="url(#sh)"/>
 <path d="M-20-52L-16-70h32L20-52zM-20 52L-16 70h32L20 52z" fill="url(#metal)"/>
 <rect x="56" y="-8" width="11" height="16" rx="3" fill="url(#metal)"/>
