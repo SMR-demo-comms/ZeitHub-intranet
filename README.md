@@ -1,4 +1,4 @@
-# Meridian Hub: demo intranet
+# ZeitHub: demo intranet
 
 A static intranet demo built for an interview showcase. It runs on GitHub Pages, and its content is edited in Pages CMS. All names, numbers and contact details are fictional.
 

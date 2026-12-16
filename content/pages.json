@@ -4,9 +4,9 @@
     "title": "New starters",
     "nav_label": "New starters",
     "show_in_nav": true,
-    "intro": "Your first weeks at Meridian: what to expect, who to meet and where to find help.",
+    "intro": "Your first weeks at ZeitGeist: what to expect, who to meet and where to find help.",
     "image": "images/depot.svg",
-    "image_alt": "Illustration of a Meridian lorry outside a depot with three loading bays",
+    "image_alt": "Illustration of a ZeitGeist lorry outside a depot with three loading bays",
     "blocks": [
       {
         "type": "text",

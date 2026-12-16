@@ -1,6 +1,6 @@
 {
-  "company": "Meridian Logistics",
-  "site_name": "Meridian Hub",
+  "company": "ZeitGeist",
+  "site_name": "ZeitHub",
   "user_name": "Ayesha Khan",
   "hero_title": "Everything you need to do your best work, in one place.",
   "hero_text": "News from across our depots, the tools you use every shift, and the people who can help.",
@@ -65,6 +65,6 @@
       "icon_image": ""
     }
   ],
-  "footer_text": "The intranet for Meridian Logistics. A demo built for an interview showcase; all names and figures are fictional.",
-  "accessibility_contact": "digital@meridian.example"
+  "footer_text": "The intranet for ZeitGeist. A demo built for an interview showcase; all names and figures are fictional.",
+  "accessibility_contact": "digital@zeitgeist.example"
 }
