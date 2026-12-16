@@ -4,18 +4,87 @@
     "category": "Company",
     "date": "2026-12-12",
     "summary": "Our biggest site investment in five years adds 120 roles and cuts trunking miles across the north.",
-    "image": "images/depot.svg",
-    "image_alt": "Illustration of a ZeitGeist lorry outside a depot with three loading bays",
-    "video": ""
+    "image": "",
+    "image_alt": "",
+    "video": "",
+    "slug": "",
+    "author": "",
+    "author_role": "",
+    "image_caption": "",
+    "blocks": []
   },
   {
     "title": "Night shift handovers: what Leeds changed",
     "category": "Colleague stories",
     "date": "2026-12-10",
     "summary": "Jide Okafor and team on the whiteboard routine that cut shift-change delays by a third.",
-    "image": "",
-    "image_alt": "",
-    "video": ""
+    "image": "images/depot.svg",
+    "image_alt": "Illustration of a ZeitGeist lorry outside a depot with three loading bays",
+    "video": "",
+    "slug": "night-shift-handovers",
+    "author": "Ayesha Khan",
+    "author_role": "Internal comms manager",
+    "image_caption": "Leeds depot, where the new handover board lives by bay three.",
+    "blocks": [
+      {
+        "type": "text",
+        "heading": "",
+        "body": "At ten to six every morning, the loading bays at Leeds go quiet for exactly seven minutes. The night team gathers round a whiteboard by bay three, and the day team walks in to a board that already tells them what's late, what's loaded and what needs a second pair of hands.\n\nIt wasn't always like this. Until the summer, shift change meant phone calls, sticky notes and a lot of walking up and down the yard looking for the right person."
+      },
+      {
+        "type": "quote",
+        "text": "We weren't short of effort. We were short of one place where everyone could see the same picture.",
+        "who": "Jide Okafor, night shift lead"
+      },
+      {
+        "type": "text",
+        "heading": "Three columns, seven minutes",
+        "body": "Jide's fix was deliberately simple: one board, three columns. Loaded and gone. Waiting, with a reason. Needs help. Each driver and picker updates their own line before the end of shift, and the handover is a stand-up, not a meeting.\n\nThe team trialled it for four weeks and timed every handover. Delays at shift change dropped by a third, and the morning team now starts loading within ten minutes of arriving."
+      },
+      {
+        "type": "cards",
+        "heading": "What made it work",
+        "items": [
+          {
+            "icon": "people",
+            "icon_image": "",
+            "title": "Everyone owns a line",
+            "text": "No one person writes the board. Each colleague updates their own work.",
+            "link": "",
+            "link_label": ""
+          },
+          {
+            "icon": "shift",
+            "icon_image": "",
+            "title": "A fixed seven minutes",
+            "text": "Same time, same place, every shift. Short enough that no one dreads it.",
+            "link": "",
+            "link_label": ""
+          },
+          {
+            "icon": "chat",
+            "icon_image": "",
+            "title": "Problems, not blame",
+            "text": "The 'needs help' column is a request, not a mark against anyone.",
+            "link": "",
+            "link_label": ""
+          }
+        ]
+      },
+      {
+        "type": "quote",
+        "text": "The best bit is walking in and knowing exactly where to start.",
+        "who": "Sam Patel, day shift picker"
+      },
+      {
+        "type": "callout",
+        "title": "Want to try it at your site?",
+        "text": "Jide has shared the board layout and a one-page guide in the Operations hub.",
+        "colour": "#00665D",
+        "link": "operations",
+        "link_label": "Go to Operations"
+      }
+    ]
   },
   {
     "title": "Winter driving: five checks before you set off",
@@ -24,7 +93,12 @@
     "summary": "Tyres, screen wash, lights, fuel and your route plan. Two minutes that matter.",
     "image": "",
     "image_alt": "",
-    "video": ""
+    "video": "",
+    "slug": "",
+    "author": "",
+    "author_role": "",
+    "image_caption": "",
+    "blocks": []
   },
   {
     "title": "Pay day moves to 19 December",
@@ -33,7 +107,12 @@
     "summary": "December pay arrives early so it lands before the holidays.",
     "image": "",
     "image_alt": "",
-    "video": ""
+    "video": "",
+    "slug": "",
+    "author": "",
+    "author_role": "",
+    "image_caption": "",
+    "blocks": []
   },
   {
     "title": "Handheld scanners update this weekend",
@@ -42,7 +121,12 @@
     "summary": "Scanners restart once overnight on Saturday. Here is what changes on screen.",
     "image": "",
     "image_alt": "",
-    "video": ""
+    "video": "",
+    "slug": "",
+    "author": "",
+    "author_role": "",
+    "image_caption": "",
+    "blocks": []
   },
   {
     "title": "Bristol team raises £8,400 for the food bank",
@@ -51,6 +135,11 @@
     "summary": "A sponsored truck pull, a bake sale and a lot of tinsel.",
     "image": "",
     "image_alt": "",
-    "video": ""
+    "video": "",
+    "slug": "",
+    "author": "",
+    "author_role": "",
+    "image_caption": "",
+    "blocks": []
   }
 ]

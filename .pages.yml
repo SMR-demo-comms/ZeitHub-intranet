@@ -49,6 +49,11 @@ components:
               - { name: text, label: Text, type: text }
               - { name: link, label: "Link (page name or https:// address)", type: string }
               - { name: link_label, label: Link text, type: string }
+      - name: quote
+        label: Pull quote
+        fields:
+          - { name: text, label: Quote, type: text }
+          - { name: who, label: "Who said it (name, role)", type: string }
       - name: callout
         label: Callout banner
         fields:
@@ -135,6 +140,13 @@ content:
       - { name: image, label: Image (optional), type: image }
       - { name: image_alt, label: "Image alt text (describe it for screen readers)", type: string }
       - { name: video, component: video }
+      - { name: slug, label: "Story address (optional, e.g. night-shift-handovers)", type: string }
+      - { name: author, label: Story author, type: string }
+      - { name: author_role, label: Author's role, type: string }
+      - { name: image_caption, label: Image caption, type: string }
+      - name: blocks
+        component: blocks
+        label: "Full story (add sections here to turn this item into a clickable story page)"
 
   - name: events
     label: Events

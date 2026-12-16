@@ -133,6 +133,14 @@ footer ul{list-style:none;padding:0;margin:0}footer li{padding:4px 0}
 .ico svg,.ico img{width:26px;height:26px;object-fit:contain}
 figure{margin:0}figcaption{font-size:15px;color:var(--soft);margin-top:8px}
 .blk{margin-bottom:36px;max-width:1000px}.blk img.full{width:100%;max-height:440px;object-fit:cover;border-radius:14px;display:block}
+.pull{margin:0;border-left:6px solid #B33F6A;padding:6px 0 6px 22px}
+.pull p{font-family:var(--disp);font-weight:700;font-size:clamp(22px,2.6vw,28px);line-height:1.35;color:var(--head);letter-spacing:0;margin:0 0 8px;max-width:none}
+.pull footer{background:none;color:var(--soft);font-size:16px}
+.story{max-width:760px}.story .blk{max-width:none}
+.byline{display:flex;gap:14px;align-items:center;margin:4px 0 0;color:var(--soft)}
+.card.linked{position:relative}.card.linked h3 a{color:inherit;text-decoration:none}.card.linked h3 a::after{content:"";position:absolute;inset:0;border-radius:18px}
+.card.linked:hover{box-shadow:0 0 0 3px var(--pteal)}.card.linked:focus-within{outline:3px solid var(--accent);outline-offset:3px}
+.readmore{font-weight:700;color:var(--link)}
 .callout{border-radius:16px;padding:22px 24px;color:#fff}.callout h3{color:#fff}
 .hubmedia{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));margin-bottom:32px}
 .newsimg{width:calc(100% + 44px);margin:-22px -22px 14px;aspect-ratio:16/9;object-fit:cover;border-radius:18px 18px 0 0;display:block;max-width:none}
@@ -218,7 +226,7 @@ figure{margin:0}figcaption{font-size:15px;color:var(--soft);margin-top:8px}
   <div class="g2">
    <div class="card" style="display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:center;background:var(--pteal)">
     <div class="av" style="width:96px;height:96px;font-size:30px;background:#D95C8A" id="spi"></div>
-    <div><span class="tag p">Colleague spotlight</span><h3 id="spt"></h3><p id="spx"></p><a href="#news">More colleague stories</a></div>
+    <div><span class="tag p">Colleague spotlight</span><h3 id="spt"></h3><p id="spx"></p><a href="#news" class="sp">Read the full story</a></div>
    </div>
    <div class="card" style="background:var(--blush)"><span class="tag p">Wellbeing</span><h3 id="wbteaser"></h3><p id="wbteasertext"></p><a href="#wellbeing" style="color:var(--accent)">Visit the wellbeing microsite</a></div>
   </div>
@@ -283,6 +291,11 @@ figure{margin:0}figcaption{font-size:15px;color:var(--soft);margin-top:8px}
  <div class="wrap band"><div class="grid" id="notes"></div>
  <h2 style="margin-top:40px">Colour palette in use</h2>
  <div class="grid" id="swatches" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr))"></div></div>
+</section>
+
+<section class="view" id="v-story" data-title="Story" hidden>
+ <div class="pagehead"><div class="wrap"><p class="crumb"><a href="#home">Home</a> / <a href="#news">News</a> / <span id="stcrumb"></span></p><span class="tag p" id="sttag"></span><h1 id="sttitle"></h1><p id="stsum"></p><div class="byline" id="stby"></div></div></div>
+ <div class="wrap band"><article class="story" id="stbody"></article><div id="stmore" style="margin-top:48px"></div></div>
 </section>
 
 <section class="view" id="v-page" data-title="Page" hidden>
@@ -353,6 +366,7 @@ const blocks=list=>(list||[]).map(b=>{const t=b.type||b._block;
  if(t==='image')return `<div class="blk">${pic(b.image,b.alt,b.caption)}</div>`;
  if(t==='video')return `<div class="blk">${b.heading?`<h2>${esc(b.heading)}</h2>`:''}${video(b.url,b.heading)}</div>`;
  if(t==='cards')return `<div class="blk" style="max-width:none">${b.heading?`<h2>${esc(b.heading)}</h2>`:''}<div class="grid">${(b.items||[]).map(c=>`<div class="card">${icoBox(c.icon,c.icon_image)}<h3>${esc(c.title)}</h3><p style="margin:0">${esc(c.text)}</p>${c.link?`<p style="margin:10px 0 0"><a href="${href(c.link)}">${esc(c.link_label||'Find out more')}</a></p>`:''}</div>`).join('')}</div></div>`;
+ if(t==='quote')return `<blockquote class="blk pull"><p>${esc(b.text)}</p>${b.who?`<footer>${esc(b.who)}</footer>`:''}</blockquote>`;
  if(t==='callout')return `<div class="blk callout" style="background:${col(b.colour,'#00665D')}">${b.title?`<h3>${esc(b.title)}</h3>`:''}${paras(b.text)}${b.link?`<a class="btn" style="background:#fff;color:#12324A;border-color:#fff" href="${href(b.link)}">${esc(b.link_label||'Find out more')}</a>`:''}</div>`;
  return ''}).join('');
 const href=l=>/^https:\/\//.test(l||'')?esc(l):'#'+key(l||'home');
@@ -366,7 +380,9 @@ $('#figs').innerHTML=(S.stats||[]).map(s=>`<div class="fig"><b>${esc(s.value)}</
 
 /* news */
 const tagc={Company:'',Safety:'p',People:'s',Technology:'m','Colleague stories':'p'};
-const newsCard=n=>`<article class="card">${img(n.image)?`<img class="newsimg" src="${img(n.image)}" alt="${esc(n.image_alt)}">`:''}<span class="tag ${tagc[n.category]??''}">${esc(n.category)}</span><h3>${esc(n.title)}</h3><p>${esc(n.summary)}</p>${n.video?video(n.video,n.title):''}<p class="muted" style="margin:0">${dt(n.date,{day:'numeric',month:'short',year:'numeric'})}</p></article>`;
+const isStory=n=>Array.isArray(n.blocks)&&n.blocks.length>0;
+const storyKey=n=>'story-'+key(n.slug||n.title);
+const newsCard=n=>`<article class="card${isStory(n)?' linked':''}">${img(n.image)?`<img class="newsimg" src="${img(n.image)}" alt="${esc(n.image_alt)}">`:''}<span class="tag ${tagc[n.category]??''}">${esc(n.category)}</span><h3>${isStory(n)?`<a href="#${storyKey(n)}">${esc(n.title)}</a>`:esc(n.title)}</h3><p>${esc(n.summary)}</p>${n.video&&!isStory(n)?video(n.video,n.title):''}<p class="muted" style="margin:0">${dt(n.date,{day:'numeric',month:'short',year:'numeric'})}${isStory(n)?' · <span class="readmore">Read the story</span>':''}</p></article>`;
 $('#homenews').innerHTML=news.slice(0,4).map(newsCard).join('');
 let nf='All';const cats=['All',...new Set(news.map(n=>n.category).filter(Boolean))];
 const drawNews=()=>{$('#newsfilters').innerHTML=cats.map((c,i)=>`<button class="chip" aria-pressed="${c===nf}" data-i="${i}">${esc(c)}</button>`).join('');
@@ -467,6 +483,17 @@ const runSearch=q=>{lastQ=q;const t=q.toLowerCase();const r=index.filter(i=>Stri
  $('#sres').innerHTML=r.length?`<p class="muted">${r.length} results</p><ul class="list">${r.map(i=>`<li><span class="tag">${i[2]}</span><a href="#${i[1]}">${esc(i[0])}</a></li>`).join('')}</ul>`:'<p>No results. Try a name, a course or a topic such as "pay".</p>'};
 $('#sform').addEventListener('submit',e=>{e.preventDefault();const q=$('#q').value.trim();if(!q)return;runSearch(q);if(location.hash==='#search')route(true);else location.hash='search'});
 
+/* stories */
+const stories=news.filter(isStory),storyKeys=stories.map(storyKey);
+const drawStory=i=>{const n=stories[i];
+ $('#stcrumb').textContent=n.title;$('#sttitle').textContent=n.title;$('#stsum').textContent=n.summary||'';
+ $('#sttag').textContent=n.category||'';$('#v-story').dataset.title=n.title;
+ $('#stby').innerHTML=`${n.author?`<span><b>${esc(n.author)}</b>${n.author_role?', '+esc(n.author_role):''}</span>`:''}<span>${dt(n.date,{day:'numeric',month:'long',year:'numeric'})}</span>`;
+ $('#stbody').innerHTML=(img(n.image)?`<div class="blk">${pic(n.image,n.image_alt,n.image_caption)}</div>`:'')+(n.video?`<div class="blk">${video(n.video,n.title)}</div>`:'')+blocks(n.blocks);
+ const more=stories.filter((x,j)=>j!==i).slice(0,3);
+ $('#stmore').innerHTML=more.length?`<h2>More colleague stories</h2><div class="grid">${more.map(newsCard).join('')}</div>`:`<p><a href="#news">Back to all news</a></p>`};
+if(stories.length)document.querySelector('#v-home a[href="#news"].sp')?.setAttribute('href','#'+storyKeys[0]);
+
 /* routing */
 const views=['home','news','hubs','wellbeing','learning','directory','showcase','search'];
 const show=(v,top)=>{document.querySelectorAll('.view').forEach(x=>x.hidden=x.id!=='v-'+v);
@@ -475,8 +502,9 @@ const show=(v,top)=>{document.querySelectorAll('.view').forEach(x=>x.hidden=x.id
 const route=e=>{let h=location.hash.slice(1);
  if(h==='content'){$('#content').focus();return}
  if(h.startsWith('wb-')){show('wellbeing','wellbeing');document.getElementById(h)?.scrollIntoView();return}
- const hi=hubKeys.indexOf(h),pi=pageKeys.indexOf(h);
- if(hi>-1){drawHub(hi);show('hub','hubs')}
+ const hi=hubKeys.indexOf(h),pi=pageKeys.indexOf(h),si=storyKeys.indexOf(h);
+ if(si>-1){drawStory(si);show('story','news')}
+ else if(hi>-1){drawHub(hi);show('hub','hubs')}
  else if(pi>-1){drawPage(pi);show('page',h)}
  else{if(!views.includes(h)||(h==='search'&&!lastQ))h='home';show(h,h==='search'?'':h)}
  window.scrollTo(0,0);if(e)$('#content').focus({preventScroll:true})};

@@ -35,6 +35,14 @@ A static intranet demo built for an interview showcase. It runs on GitHub Pages,
 - **Video:** paste a YouTube, Vimeo or Microsoft Stream (SharePoint) link into a video field. The site turns it into an embedded player.
 - **New pages:** in Pages (page builder), add a page, give it an address such as `benefits`, and stack sections. Tick "Show in main menu" to add it to the navigation.
 
+## Adding a colleague story (blog post)
+
+1. In Pages CMS open **News** and add an item.
+2. Set Category to **Colleague stories**, and fill in the headline, date and short summary. The summary shows on the card.
+3. Add a photo with alt text and a caption, plus the author's name and role.
+4. Under **Full story**, add sections: Text, Pull quote, Image, Video, Cards with icons or a Callout banner.
+5. Save. Any news item that has Full story sections becomes clickable and opens as its own article page. Items without them stay as simple cards.
+
 ## Fonts and dyslexia-friendly design
 
 The site follows the British Dyslexia Association style guide:
