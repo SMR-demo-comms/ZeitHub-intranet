@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 420" role="img" aria-labelledby="t">
+<title id="t">An abstract navy globe circled by a watch, whose warm sand strap forms the globe's orbit</title>
+<defs><clipPath id="arch"><path d="M80 420V170C80 70 170 10 290 10S520 70 520 170V420z"/></clipPath>
+<clipPath id="g"><circle cx="290" cy="210" r="128"/></clipPath></defs>
+<path d="M60 420V160C60 60 160 0 290 0S520 60 520 160V420z" fill="#007A6E"/>
+<g clip-path="url(#arch)">
+<rect width="520" height="420" fill="#F6F1E8"/>
+<circle cx="440" cy="70" r="150" fill="#D8C6A5" opacity=".35"/>
+<path d="M88.0 283.5A215 64 -20 0 1 492.0 136.5" fill="none" stroke="#D8C6A5" stroke-width="26"/>
+<path d="M88.0 283.5A215 64 -20 0 1 492.0 136.5" fill="none" stroke="#c9b490" stroke-width="26" stroke-opacity=".5"/>
+<circle cx="290" cy="210" r="128" fill="#12324A"/>
+<g clip-path="url(#g)">
+<circle cx="360" cy="170" r="150" fill="#00665D"/>
+<circle cx="410" cy="130" r="120" fill="#007A6E"/>
+<g fill="none" stroke="#DDEFEA" stroke-opacity=".45" stroke-width="1.5">
+<ellipse cx="290" cy="210" rx="36" ry="128"/><ellipse cx="290" cy="210" rx="84" ry="128"/><path d="M290 82v256"/>
+<ellipse cx="290" cy="210" rx="128" ry="40"/><ellipse cx="290" cy="210" rx="128" ry="88"/><path d="M162 210h256"/></g>
+</g>
+<path d="M88.0 283.5A215 64 -20 0 0 492.0 136.5" fill="none" stroke="#D8C6A5" stroke-width="26"/>
+<path d="M88.0 283.5A215 64 -20 0 0 492.0 136.5" fill="none" stroke="#F6F1E8" stroke-width="1.5" stroke-dasharray="5 6" transform="translate(0 -8)" opacity=".8"/>
+<circle cx="472.9" cy="179.5" r="3.2" fill="#12324A" opacity=".55"/><circle cx="450.5" cy="198.9" r="3.2" fill="#12324A" opacity=".55"/><circle cx="421.1" cy="218.7" r="3.2" fill="#12324A" opacity=".55"/>
+<g transform="translate(311.9 270.1) rotate(-20)">
+<rect x="-34" y="-74" width="68" height="148" rx="10" fill="#D8C6A5"/>
+<rect x="64" y="-7" width="12" height="14" rx="3" fill="#D8C6A5"/>
+<circle r="66" fill="#12324A"/>
+<circle r="58" fill="#F6F1E8"/>
+<g stroke="#12324A" stroke-width="3" stroke-linecap="round"><path d="M0-50v9M0 41v9M-50 0h9M41 0h9"/></g>
+<circle r="58" fill="none" stroke="#D8C6A5" stroke-width="2"/>
+<path d="M0 0L-24-17" stroke="#12324A" stroke-width="5" stroke-linecap="round"/>
+<path d="M0 0L27-31" stroke="#12324A" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M0 0L-6 42" stroke="#B33F6A" stroke-width="2" stroke-linecap="round"/>
+<circle r="4.5" fill="#B33F6A"/>
+</g>
+</g>
+<path d="M0 420C120 380 260 400 380 350S500 300 520 300V420z" fill="#007A6E"/>
+<path d="M90 420C220 400 340 410 430 370S510 340 520 338V420z" fill="#D95C8A"/>
+</svg>
